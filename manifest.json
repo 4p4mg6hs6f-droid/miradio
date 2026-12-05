@@ -1,0 +1,4398 @@
+{
+ "version": 1,
+ "categories": {
+  "it": {
+   "label": "IT",
+   "updated_at": "2026-12-05T11:08:23.723579+00:00",
+   "voices": {
+    "male": {
+     "total_sec": 2685.5,
+     "chunks": [
+      {
+       "title": "IT 뉴스 브리핑",
+       "source": "",
+       "link": "",
+       "audio": "audio/it-male-202612051057-000.mp3",
+       "duration": 6.7
+      },
+      {
+       "title": "11번가, 판매자·고객 개인정보 7000여 건 유출",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205182926",
+       "audio": "audio/it-male-202612051057-001.mp3",
+       "duration": 63.9
+      },
+      {
+       "title": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000119",
+       "audio": "audio/it-male-202612051057-002.mp3",
+       "duration": 48.2
+      },
+      {
+       "title": "AI+국방 의료·온톨로지·클러스터·데이터센터 구축 방안 모색",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205161808",
+       "audio": "audio/it-male-202612051057-003.mp3",
+       "duration": 66.3
+      },
+      {
+       "title": "뉴욕 지하철서 중국인 40대 남성 숨져…10대들에 집단폭행 당해",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000118",
+       "audio": "audio/it-male-202612051057-004.mp3",
+       "duration": 46.3
+      },
+      {
+       "title": "고려대 개인정보보호대학원 교우회, 제1회 정기총회 개최",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205155111",
+       "audio": "audio/it-male-202612051057-005.mp3",
+       "duration": 65.4
+      },
+      {
+       "title": "[ET포토] 임인선, '송재봉 국회의원상 수상((2026 제2회 충북시니어모델선발대회)",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000117",
+       "audio": "audio/it-male-202612051057-006.mp3",
+       "duration": 26.8
+      },
+      {
+       "title": "계란프라이 협곡, 파충류 비늘 서리…화성 궤도서 본 20년 기록들 [놀라운 우주]",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/science/science_general/1290661.html",
+       "audio": "audio/it-male-202612051057-007.mp3",
+       "duration": 8.0
+      },
+      {
+       "title": "우티마코 \"펌웨어 업데이트로 양자내성암호 기능 제공\"",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205154446",
+       "audio": "audio/it-male-202612051057-008.mp3",
+       "duration": 64.2
+      },
+      {
+       "title": "[ET포토] 이장한, '송재봉 국회원상 수상(2026 제2회 충북시니어모델선발대회)",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000116",
+       "audio": "audio/it-male-202612051057-009.mp3",
+       "duration": 26.4
+      },
+      {
+       "title": "\"젠슨 황, 연간 50~100개 기업 투자 검토…직접 관여 잦아\"",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205114720",
+       "audio": "audio/it-male-202612051057-010.mp3",
+       "duration": 63.0
+      },
+      {
+       "title": "[ET포토] 2026 제2회 충북시니어모델선발대회, '드레스와 한복 패션쇼가 펼쳐지는 무대'",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000115",
+       "audio": "audio/it-male-202612051057-011.mp3",
+       "duration": 28.1
+      },
+      {
+       "title": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205120307",
+       "audio": "audio/it-male-202612051057-012.mp3",
+       "duration": 63.7
+      },
+      {
+       "title": "이주희 의원, 민간기업 지원 중심 ‘우주항공산업 진흥법’ 발의",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205123435",
+       "audio": "audio/it-male-202612051057-013.mp3",
+       "duration": 64.4
+      },
+      {
+       "title": "AI안전포럼 7일 출범...국회서 민관 공동 대응 논의",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205123144",
+       "audio": "audio/it-male-202612051057-014.mp3",
+       "duration": 68.2
+      },
+      {
+       "title": "AI 보이스피싱 탐지 기준 생긴다",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205122654",
+       "audio": "audio/it-male-202612051057-015.mp3",
+       "duration": 57.7
+      },
+      {
+       "title": "[인사] 과학기술정보통신부",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205122137",
+       "audio": "audio/it-male-202612051057-016.mp3",
+       "duration": 11.6
+      },
+      {
+       "title": "고점 대비 '30% 뚝' 엔비디아 1조 넘게 사들인 서학개미…청문회 후 변동성은 예측 불가",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000110",
+       "audio": "audio/it-male-202612051057-017.mp3",
+       "duration": 48.2
+      },
+      {
+       "title": "GAC, 1~11월 누적 수출 24만 7000대로 해외 사업 질적 성장에 새 이정표 세워",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205111003",
+       "audio": "audio/it-male-202612051057-018.mp3",
+       "duration": 70.3
+      },
+      {
+       "title": "젠슨 황도 청문회선 '모르쇠'…“기억 안 난다” 138번, “모른다” 122번",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000109",
+       "audio": "audio/it-male-202612051057-019.mp3",
+       "duration": 47.0
+      },
+      {
+       "title": "[보안 칼럼] AI시대, 다시 화두가 돼야 할 보안산업 성장",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205110907",
+       "audio": "audio/it-male-202612051057-020.mp3",
+       "duration": 66.9
+      },
+      {
+       "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속'",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000108",
+       "audio": "audio/it-male-202612051057-021.mp3",
+       "duration": 53.4
+      },
+      {
+       "title": "K-조선, 수주는 늘었는데 점유율은 하락…중국과 격차 확대",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204175244",
+       "audio": "audio/it-male-202612051057-022.mp3",
+       "duration": 74.7
+      },
+      {
+       "title": "테이텀 \"AI활용 막는 대신 허용 기준 세우는 보안 필요\"",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204163214",
+       "audio": "audio/it-male-202612051057-023.mp3",
+       "duration": 65.2
+      },
+      {
+       "title": "엑셈, 56억 규모 한전 ‘MDMS 사업’ 수주",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205103443",
+       "audio": "audio/it-male-202612051057-024.mp3",
+       "duration": 68.5
+      },
+      {
+       "title": "[최경진 未來法道] 피클이 쏘아올린 질문...AI를 무엇으로 믿을까",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205102539",
+       "audio": "audio/it-male-202612051057-025.mp3",
+       "duration": 69.6
+      },
+      {
+       "title": "토스트 얼마나 잘구우면…조회수 1000만 찍은 알바생에 500만원 쐈다",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000104",
+       "audio": "audio/it-male-202612051057-026.mp3",
+       "duration": 41.2
+      },
+      {
+       "title": "성인 특별관에 신작 '오즈'…위메이드커넥트, AGF서 서브컬처 3종 선봬",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204171207",
+       "audio": "audio/it-male-202612051057-027.mp3",
+       "duration": 66.3
+      },
+      {
+       "title": "안산도시공사, 방한용품 80세트 전달…'연말의 이웃 나눔'도 잇따라",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000103",
+       "audio": "audio/it-male-202612051057-028.mp3",
+       "duration": 45.7
+      },
+      {
+       "title": "美 하원 정보위 \"젠슨 황, 10일 비공개 청문회 출석\"",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205090858",
+       "audio": "audio/it-male-202612051057-029.mp3",
+       "duration": 61.8
+      },
+      {
+       "title": "[ET포토] 이장섭 청주시 시장, '참가자들과 함께'",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000102",
+       "audio": "audio/it-male-202612051057-030.mp3",
+       "duration": 24.9
+      },
+      {
+       "title": "청년 과학기술 인재, 산업 전환의 원동력으로 부상",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205101003",
+       "audio": "audio/it-male-202612051057-031.mp3",
+       "duration": 56.7
+      },
+      {
+       "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등 편익 개선 기대",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000100",
+       "audio": "audio/it-male-202612051057-032.mp3",
+       "duration": 45.1
+      },
+      {
+       "title": "RE100 산단, 전력만 바꿔서는 부족...탄소 데이터 요건 담아야",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205100616",
+       "audio": "audio/it-male-202612051057-033.mp3",
+       "duration": 65.4
+      },
+      {
+       "title": "네이버, AI탭에도 광고 넣는다…AI 수익화 박차",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000099",
+       "audio": "audio/it-male-202612051057-034.mp3",
+       "duration": 44.0
+      },
+      {
+       "title": "에스피지, 美 빅테크 3사에 휴머노이드 액추에이터 샘플 공급",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204160349",
+       "audio": "audio/it-male-202612051057-035.mp3",
+       "duration": 62.3
+      },
+      {
+       "title": "용인시, '고용 우수기업' 8곳 인증…각종 지원사업 가점 등 혜택 제공",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000101",
+       "audio": "audio/it-male-202612051057-036.mp3",
+       "duration": 50.9
+      },
+      {
+       "title": "\"가격 올려놓고 할인하는 척\"…호주 대형마트 소비자 기만 적발",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205090930",
+       "audio": "audio/it-male-202612051057-037.mp3",
+       "duration": 62.2
+      },
+      {
+       "title": "국산 AI 써도 기업에 종속…국방 AX 해법 '소버린 테크'",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204225228",
+       "audio": "audio/it-male-202612051057-038.mp3",
+       "duration": 64.6
+      },
+      {
+       "title": "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000090",
+       "audio": "audio/it-male-202612051057-039.mp3",
+       "duration": 43.7
+      },
+      {
+       "title": "아침 쌀쌀, 낮 최고 20도 ‘포근’… “영동·경북 동해안 산불 조심”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/science/science_general/1289677.html",
+       "audio": "audio/it-male-202612051057-040.mp3",
+       "duration": 7.9
+      },
+      {
+       "title": "엔씨, 신더시티-타임 테이커즈로 글로벌 슈팅 시장 공략",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204234225",
+       "audio": "audio/it-male-202612051057-041.mp3",
+       "duration": 61.2
+      },
+      {
+       "title": "[주말 문화지도] 게임부터 웹툰까지…AGF 2026 필수 방문 부스 톱5",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204153328",
+       "audio": "audio/it-male-202612051057-042.mp3",
+       "duration": 61.4
+      },
+      {
+       "title": "스페인 원형 경기장 밑에서 무슨 일이…남성 390명 두개골 발견",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205075447",
+       "audio": "audio/it-male-202612051057-043.mp3",
+       "duration": 62.6
+      },
+      {
+       "title": "토요일 포근, 일요일 반짝 추위…초겨울 날씨, 슈퍼 엘니뇨 ‘롤코’ 탔다",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/science/science_general/1289537.html",
+       "audio": "audio/it-male-202612051057-044.mp3",
+       "duration": 8.4
+      },
+      {
+       "title": "'넥스트 ASML' 키울 자본이 없다...유럽중앙은행서 나온 자성론",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205083042",
+       "audio": "audio/it-male-202612051057-045.mp3",
+       "duration": 61.7
+      },
+      {
+       "title": "“고경력자를 지역 산업 주축으로”…은퇴 과학자 활용 속도",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261204000293",
+       "audio": "audio/it-male-202612051057-046.mp3",
+       "duration": 43.4
+      },
+      {
+       "title": "'쇼핑의 계절' 11월...국경 넘나든 할인전에 소비자 지갑 열렸다",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204161521",
+       "audio": "audio/it-male-202612051057-047.mp3",
+       "duration": 63.9
+      },
+      {
+       "title": "“사망 앞당긴 데이터센터 대기오염…거리 예외 없이 한해 650명 추산”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/science/science_general/1289461.html",
+       "audio": "audio/it-male-202612051057-048.mp3",
+       "duration": 7.2
+      },
+      {
+       "title": "한 번 충전에 나흘 거뜬…'괴물 배터리’ 스마트폰 온다",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204154201",
+       "audio": "audio/it-male-202612051057-049.mp3",
+       "duration": 63.0
+      },
+      {
+       "title": "술 잘못 마셨다가 마을 주민 25명 숨져…'가짜 술' 뭐길래",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000053",
+       "audio": "audio/it-male-202612051057-050.mp3",
+       "duration": 44.1
+      },
+      {
+       "title": "중국 기업, 디지털 전환 예산 31% 5G·AI에 쓴다",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205081745",
+       "audio": "audio/it-male-202612051057-051.mp3",
+       "duration": 71.1
+      },
+      {
+       "title": "코끼리는 다 순하다는 편견…印서 야생 코끼리 공격에 프랑스 여성 참변",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261204000299",
+       "audio": "audio/it-male-202612051057-052.mp3",
+       "duration": 45.2
+      },
+      {
+       "title": "AI에 무너지는 난제들…“수학 계속 해도 될까” 수학자들도 계산이 안 선다",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/science/science_general/1289376.html",
+       "audio": "audio/it-male-202612051057-053.mp3",
+       "duration": 6.9
+      }
+     ]
+    },
+    "female": {
+     "total_sec": 2511.9,
+     "chunks": [
+      {
+       "title": "IT 뉴스 브리핑",
+       "source": "",
+       "link": "",
+       "audio": "audio/it-female-202612051057-000.mp3",
+       "duration": 6.0
+      },
+      {
+       "title": "11번가, 판매자·고객 개인정보 7000여 건 유출",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205182926",
+       "audio": "audio/it-female-202612051057-001.mp3",
+       "duration": 62.1
+      },
+      {
+       "title": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000119",
+       "audio": "audio/it-female-202612051057-002.mp3",
+       "duration": 45.1
+      },
+      {
+       "title": "AI+국방 의료·온톨로지·클러스터·데이터센터 구축 방안 모색",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205161808",
+       "audio": "audio/it-female-202612051057-003.mp3",
+       "duration": 60.7
+      },
+      {
+       "title": "뉴욕 지하철서 중국인 40대 남성 숨져…10대들에 집단폭행 당해",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000118",
+       "audio": "audio/it-female-202612051057-004.mp3",
+       "duration": 42.5
+      },
+      {
+       "title": "고려대 개인정보보호대학원 교우회, 제1회 정기총회 개최",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205155111",
+       "audio": "audio/it-female-202612051057-005.mp3",
+       "duration": 60.9
+      },
+      {
+       "title": "[ET포토] 임인선, '송재봉 국회의원상 수상((2026 제2회 충북시니어모델선발대회)",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000117",
+       "audio": "audio/it-female-202612051057-006.mp3",
+       "duration": 25.9
+      },
+      {
+       "title": "계란프라이 협곡, 파충류 비늘 서리…화성 궤도서 본 20년 기록들 [놀라운 우주]",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/science/science_general/1290661.html",
+       "audio": "audio/it-female-202612051057-007.mp3",
+       "duration": 6.8
+      },
+      {
+       "title": "우티마코 \"펌웨어 업데이트로 양자내성암호 기능 제공\"",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205154446",
+       "audio": "audio/it-female-202612051057-008.mp3",
+       "duration": 60.4
+      },
+      {
+       "title": "[ET포토] 이장한, '송재봉 국회원상 수상(2026 제2회 충북시니어모델선발대회)",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000116",
+       "audio": "audio/it-female-202612051057-009.mp3",
+       "duration": 25.0
+      },
+      {
+       "title": "\"젠슨 황, 연간 50~100개 기업 투자 검토…직접 관여 잦아\"",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205114720",
+       "audio": "audio/it-female-202612051057-010.mp3",
+       "duration": 59.0
+      },
+      {
+       "title": "[ET포토] 2026 제2회 충북시니어모델선발대회, '드레스와 한복 패션쇼가 펼쳐지는 무대'",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000115",
+       "audio": "audio/it-female-202612051057-011.mp3",
+       "duration": 25.7
+      },
+      {
+       "title": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205120307",
+       "audio": "audio/it-female-202612051057-012.mp3",
+       "duration": 62.6
+      },
+      {
+       "title": "이주희 의원, 민간기업 지원 중심 ‘우주항공산업 진흥법’ 발의",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205123435",
+       "audio": "audio/it-female-202612051057-013.mp3",
+       "duration": 59.2
+      },
+      {
+       "title": "AI안전포럼 7일 출범...국회서 민관 공동 대응 논의",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205123144",
+       "audio": "audio/it-female-202612051057-014.mp3",
+       "duration": 64.1
+      },
+      {
+       "title": "AI 보이스피싱 탐지 기준 생긴다",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205122654",
+       "audio": "audio/it-female-202612051057-015.mp3",
+       "duration": 56.1
+      },
+      {
+       "title": "[인사] 과학기술정보통신부",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205122137",
+       "audio": "audio/it-female-202612051057-016.mp3",
+       "duration": 10.6
+      },
+      {
+       "title": "고점 대비 '30% 뚝' 엔비디아 1조 넘게 사들인 서학개미…청문회 후 변동성은 예측 불가",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000110",
+       "audio": "audio/it-female-202612051057-017.mp3",
+       "duration": 45.2
+      },
+      {
+       "title": "GAC, 1~11월 누적 수출 24만 7000대로 해외 사업 질적 성장에 새 이정표 세워",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205111003",
+       "audio": "audio/it-female-202612051057-018.mp3",
+       "duration": 68.0
+      },
+      {
+       "title": "젠슨 황도 청문회선 '모르쇠'…“기억 안 난다” 138번, “모른다” 122번",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000109",
+       "audio": "audio/it-female-202612051057-019.mp3",
+       "duration": 42.9
+      },
+      {
+       "title": "[보안 칼럼] AI시대, 다시 화두가 돼야 할 보안산업 성장",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205110907",
+       "audio": "audio/it-female-202612051057-020.mp3",
+       "duration": 61.6
+      },
+      {
+       "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속'",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000108",
+       "audio": "audio/it-female-202612051057-021.mp3",
+       "duration": 45.9
+      },
+      {
+       "title": "K-조선, 수주는 늘었는데 점유율은 하락…중국과 격차 확대",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204175244",
+       "audio": "audio/it-female-202612051057-022.mp3",
+       "duration": 70.4
+      },
+      {
+       "title": "테이텀 \"AI활용 막는 대신 허용 기준 세우는 보안 필요\"",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204163214",
+       "audio": "audio/it-female-202612051057-023.mp3",
+       "duration": 58.8
+      },
+      {
+       "title": "엑셈, 56억 규모 한전 ‘MDMS 사업’ 수주",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205103443",
+       "audio": "audio/it-female-202612051057-024.mp3",
+       "duration": 62.0
+      },
+      {
+       "title": "[최경진 未來法道] 피클이 쏘아올린 질문...AI를 무엇으로 믿을까",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205102539",
+       "audio": "audio/it-female-202612051057-025.mp3",
+       "duration": 65.0
+      },
+      {
+       "title": "토스트 얼마나 잘구우면…조회수 1000만 찍은 알바생에 500만원 쐈다",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000104",
+       "audio": "audio/it-female-202612051057-026.mp3",
+       "duration": 38.5
+      },
+      {
+       "title": "성인 특별관에 신작 '오즈'…위메이드커넥트, AGF서 서브컬처 3종 선봬",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204171207",
+       "audio": "audio/it-female-202612051057-027.mp3",
+       "duration": 61.2
+      },
+      {
+       "title": "안산도시공사, 방한용품 80세트 전달…'연말의 이웃 나눔'도 잇따라",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000103",
+       "audio": "audio/it-female-202612051057-028.mp3",
+       "duration": 43.9
+      },
+      {
+       "title": "美 하원 정보위 \"젠슨 황, 10일 비공개 청문회 출석\"",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205090858",
+       "audio": "audio/it-female-202612051057-029.mp3",
+       "duration": 60.4
+      },
+      {
+       "title": "[ET포토] 이장섭 청주시 시장, '참가자들과 함께'",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000102",
+       "audio": "audio/it-female-202612051057-030.mp3",
+       "duration": 22.9
+      },
+      {
+       "title": "청년 과학기술 인재, 산업 전환의 원동력으로 부상",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205101003",
+       "audio": "audio/it-female-202612051057-031.mp3",
+       "duration": 51.4
+      },
+      {
+       "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등 편익 개선 기대",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000100",
+       "audio": "audio/it-female-202612051057-032.mp3",
+       "duration": 41.6
+      },
+      {
+       "title": "RE100 산단, 전력만 바꿔서는 부족...탄소 데이터 요건 담아야",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205100616",
+       "audio": "audio/it-female-202612051057-033.mp3",
+       "duration": 62.2
+      },
+      {
+       "title": "네이버, AI탭에도 광고 넣는다…AI 수익화 박차",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000099",
+       "audio": "audio/it-female-202612051057-034.mp3",
+       "duration": 41.5
+      },
+      {
+       "title": "에스피지, 美 빅테크 3사에 휴머노이드 액추에이터 샘플 공급",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204160349",
+       "audio": "audio/it-female-202612051057-035.mp3",
+       "duration": 59.2
+      },
+      {
+       "title": "용인시, '고용 우수기업' 8곳 인증…각종 지원사업 가점 등 혜택 제공",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000101",
+       "audio": "audio/it-female-202612051057-036.mp3",
+       "duration": 45.6
+      },
+      {
+       "title": "\"가격 올려놓고 할인하는 척\"…호주 대형마트 소비자 기만 적발",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205090930",
+       "audio": "audio/it-female-202612051057-037.mp3",
+       "duration": 57.5
+      },
+      {
+       "title": "국산 AI 써도 기업에 종속…국방 AX 해법 '소버린 테크'",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204225228",
+       "audio": "audio/it-female-202612051057-038.mp3",
+       "duration": 59.5
+      },
+      {
+       "title": "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000090",
+       "audio": "audio/it-female-202612051057-039.mp3",
+       "duration": 43.2
+      },
+      {
+       "title": "아침 쌀쌀, 낮 최고 20도 ‘포근’… “영동·경북 동해안 산불 조심”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/science/science_general/1289677.html",
+       "audio": "audio/it-female-202612051057-040.mp3",
+       "duration": 6.7
+      },
+      {
+       "title": "엔씨, 신더시티-타임 테이커즈로 글로벌 슈팅 시장 공략",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204234225",
+       "audio": "audio/it-female-202612051057-041.mp3",
+       "duration": 56.9
+      },
+      {
+       "title": "[주말 문화지도] 게임부터 웹툰까지…AGF 2026 필수 방문 부스 톱5",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204153328",
+       "audio": "audio/it-female-202612051057-042.mp3",
+       "duration": 58.1
+      },
+      {
+       "title": "스페인 원형 경기장 밑에서 무슨 일이…남성 390명 두개골 발견",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205075447",
+       "audio": "audio/it-female-202612051057-043.mp3",
+       "duration": 58.8
+      },
+      {
+       "title": "토요일 포근, 일요일 반짝 추위…초겨울 날씨, 슈퍼 엘니뇨 ‘롤코’ 탔다",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/science/science_general/1289537.html",
+       "audio": "audio/it-female-202612051057-044.mp3",
+       "duration": 6.7
+      },
+      {
+       "title": "'넥스트 ASML' 키울 자본이 없다...유럽중앙은행서 나온 자성론",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205083042",
+       "audio": "audio/it-female-202612051057-045.mp3",
+       "duration": 58.1
+      },
+      {
+       "title": "“고경력자를 지역 산업 주축으로”…은퇴 과학자 활용 속도",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261204000293",
+       "audio": "audio/it-female-202612051057-046.mp3",
+       "duration": 40.9
+      },
+      {
+       "title": "'쇼핑의 계절' 11월...국경 넘나든 할인전에 소비자 지갑 열렸다",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204161521",
+       "audio": "audio/it-female-202612051057-047.mp3",
+       "duration": 60.4
+      },
+      {
+       "title": "“사망 앞당긴 데이터센터 대기오염…거리 예외 없이 한해 650명 추산”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/science/science_general/1289461.html",
+       "audio": "audio/it-female-202612051057-048.mp3",
+       "duration": 5.9
+      },
+      {
+       "title": "한 번 충전에 나흘 거뜬…'괴물 배터리’ 스마트폰 온다",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261204154201",
+       "audio": "audio/it-female-202612051057-049.mp3",
+       "duration": 60.2
+      },
+      {
+       "title": "술 잘못 마셨다가 마을 주민 25명 숨져…'가짜 술' 뭐길래",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261205000053",
+       "audio": "audio/it-female-202612051057-050.mp3",
+       "duration": 42.5
+      },
+      {
+       "title": "중국 기업, 디지털 전환 예산 31% 5G·AI에 쓴다",
+       "source": "ZDNet Korea",
+       "link": "https://zdnet.co.kr/view/?no=20261205081745",
+       "audio": "audio/it-female-202612051057-051.mp3",
+       "duration": 66.4
+      },
+      {
+       "title": "코끼리는 다 순하다는 편견…印서 야생 코끼리 공격에 프랑스 여성 참변",
+       "source": "전자신문",
+       "link": "https://www.etnews.com/20261204000299",
+       "audio": "audio/it-female-202612051057-052.mp3",
+       "duration": 42.9
+      },
+      {
+       "title": "AI에 무너지는 난제들…“수학 계속 해도 될까” 수학자들도 계산이 안 선다",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/science/science_general/1289376.html",
+       "audio": "audio/it-female-202612051057-053.mp3",
+       "duration": 6.3
+      }
+     ]
+    }
+   }
+  },
+  "politics": {
+   "label": "정치",
+   "updated_at": "2026-12-05T11:04:07.234597+00:00",
+   "voices": {
+    "male": {
+     "total_sec": 1389.3,
+     "chunks": [
+      {
+       "title": "정치 뉴스 브리핑",
+       "source": "",
+       "link": "",
+       "audio": "audio/politics-male-202612051057-000.mp3",
+       "duration": 6.7
+      },
+      {
+       "title": "張 \"曺탄핵, 개가 주인을 무는 짓\"…국힘, 경북 영주서 규탄대회(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033551001",
+       "audio": "audio/politics-male-202612051057-001.mp3",
+       "duration": 24.3
+      },
+      {
+       "title": "“더러운…” 한준호 ‘인종 비하’ 발언, 홍콩 언론도 보도",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290670.html",
+       "audio": "audio/politics-male-202612051057-002.mp3",
+       "duration": 21.0
+      },
+      {
+       "title": "李대통령 \"사욕을 가치로 포장…극좌·극우선동 사익 연합 심각\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027651001",
+       "audio": "audio/politics-male-202612051057-003.mp3",
+       "duration": 22.1
+      },
+      {
+       "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/bluehouse/1290656.html",
+       "audio": "audio/politics-male-202612051057-004.mp3",
+       "duration": 22.8
+      },
+      {
+       "title": "한동훈, 張과 같은날 TK 찾아 \"대충하면 與 못이긴다…합쳐야\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205046500001",
+       "audio": "audio/politics-male-202612051057-005.mp3",
+       "duration": 20.7
+      },
+      {
+       "title": "‘원광보건대 학력 누락’ 한준호, 공무집행방해 등으로 고발당해",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290650.html",
+       "audio": "audio/politics-male-202612051057-006.mp3",
+       "duration": 22.5
+      },
+      {
+       "title": "野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030151001",
+       "audio": "audio/politics-male-202612051057-007.mp3",
+       "duration": 20.5
+      },
+      {
+       "title": "장동혁의 ‘회피 정치’…조작징계·내란 사과 이슈마다 국회 밖으로",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290637.html",
+       "audio": "audio/politics-male-202612051057-008.mp3",
+       "duration": 18.4
+      },
+      {
+       "title": "‘정윤회 문건’ 박관천 경호처 정책관 사직서 제출",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/bluehouse/1290625.html",
+       "audio": "audio/politics-male-202612051057-009.mp3",
+       "duration": 20.6
+      },
+      {
+       "title": "국힘 \"'인생 날조', 한준호 사퇴해야\"…민주 \"저열한 정치공세\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030100001",
+       "audio": "audio/politics-male-202612051057-010.mp3",
+       "duration": 21.0
+      },
+      {
+       "title": "강경화 “북-미 대화 가능성 여전…한미 안보 협의도 재개 기대”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290621.html",
+       "audio": "audio/politics-male-202612051057-011.mp3",
+       "duration": 20.5
+      },
+      {
+       "title": "국힘 \"與, 曺탄핵 기각시 전원 의원직 사퇴·당해산 약속해야\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027500001",
+       "audio": "audio/politics-male-202612051057-012.mp3",
+       "duration": 21.2
+      },
+      {
+       "title": "이 대통령, 내란특수본 방문…“다시는 내란 꿈꿀 수 없도록 수사하라”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290620.html",
+       "audio": "audio/politics-male-202612051057-013.mp3",
+       "duration": 18.3
+      },
+      {
+       "title": "與, 전국법원장회의 성명에 \"사법 독립 명분으로 조희대 비호\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027700001",
+       "audio": "audio/politics-male-202612051057-014.mp3",
+       "duration": 22.3
+      },
+      {
+       "title": "정청래 “김민석 징계 청원, 기각·경고로 끝나면 납득할 당원 있겠나”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/assembly/1290619.html",
+       "audio": "audio/politics-male-202612051057-015.mp3",
+       "duration": 17.5
+      },
+      {
+       "title": "[부고] 김교흥(더불어민주당 국회의원)씨 빙부상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028000001",
+       "audio": "audio/politics-male-202612051057-016.mp3",
+       "duration": 20.0
+      },
+      {
+       "title": "이 대통령 “남북 사이 바늘구멍도 안 놓칠 것…북미 대화 불씨도”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290604.html",
+       "audio": "audio/politics-male-202612051057-017.mp3",
+       "duration": 18.6
+      },
+      {
+       "title": "송민순 “비핵화 사라진 ‘지정학적 마비 시대’…전작권 전환 집중해야”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290582.html",
+       "audio": "audio/politics-male-202612051057-018.mp3",
+       "duration": 17.3
+      },
+      {
+       "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발당해",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025900004",
+       "audio": "audio/politics-male-202612051057-019.mp3",
+       "duration": 35.1
+      },
+      {
+       "title": "이 대통령, 내란 옹호론에 “현 대통령이 사유 없이 계엄해도 되나” 비판",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290580.html",
+       "audio": "audio/politics-male-202612051057-020.mp3",
+       "duration": 24.3
+      },
+      {
+       "title": "또 등장한 '욱일기' 서프보드…서경덕 \"국제 대회서 퇴출해야\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204124900371",
+       "audio": "audio/politics-male-202612051057-021.mp3",
+       "duration": 24.9
+      },
+      {
+       "title": "[뉴스 다이브] 뻔뻔한 ‘내란 부부’의 기도문",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290576.html",
+       "audio": "audio/politics-male-202612051057-022.mp3",
+       "duration": 20.4
+      },
+      {
+       "title": "김포 '평화경제특구 후보지' 선정에 기대감↑…\"자족도시 기회\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204107400065",
+       "audio": "audio/politics-male-202612051057-023.mp3",
+       "duration": 27.9
+      },
+      {
+       "title": "민주, 한준호 ‘학력 누락’ 의혹에 “의식적으로 부풀리는 것과 달라”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/assembly/1290574.html",
+       "audio": "audio/politics-male-202612051057-024.mp3",
+       "duration": 24.3
+      },
+      {
+       "title": "'선거용품 입찰비리' 구속영장 기각…선관위특검 수사 난항(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204178652004",
+       "audio": "audio/politics-male-202612051057-025.mp3",
+       "duration": 23.3
+      },
+      {
+       "title": "이명박, 조희대 탄핵 추진 우회 비판…“요즘 입법기관이 최고 우위”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290573.html",
+       "audio": "audio/politics-male-202612051057-026.mp3",
+       "duration": 22.3
+      },
+      {
+       "title": "'선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204178651004",
+       "audio": "audio/politics-male-202612051057-027.mp3",
+       "duration": 22.6
+      },
+      {
+       "title": "국힘, 한준호에 “의혹 양파 껍질마냥 나와…즉각 사퇴” 맹공",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290571.html",
+       "audio": "audio/politics-male-202612051057-028.mp3",
+       "duration": 20.6
+      },
+      {
+       "title": "[속보] '선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204178600004",
+       "audio": "audio/politics-male-202612051057-029.mp3",
+       "duration": 17.4
+      },
+      {
+       "title": "한준호 ‘대학 입학, 취업 경력’ 오락가락…“학력 기재 미흡” 사과",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290550.html",
+       "audio": "audio/politics-male-202612051057-030.mp3",
+       "duration": 18.4
+      },
+      {
+       "title": "대미외교 재정비하나…강경화 주미대사 교체 가능성 거론",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204177000001",
+       "audio": "audio/politics-male-202612051057-031.mp3",
+       "duration": 18.7
+      },
+      {
+       "title": "세종 흉기난동범, 피해자 2년간 괴롭혔다…49차례 스토킹",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290540.html",
+       "audio": "audio/politics-male-202612051057-032.mp3",
+       "duration": 16.1
+      },
+      {
+       "title": "張 \"당게 셧다운, 韓대표측 지시 확인\" 韓 \"디도스 점검을 호도\"(종합2보)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154452001",
+       "audio": "audio/politics-male-202612051057-033.mp3",
+       "duration": 17.8
+      },
+      {
+       "title": "강금실, 컨설팅회사 대표직 친언니에게 넘겼다…국정원장 지명 5일 전에",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/defense/1290529.html",
+       "audio": "audio/politics-male-202612051057-034.mp3",
+       "duration": 15.2
+      },
+      {
+       "title": "헌정회, 정치원로·헌법학자 등과 헌법개정 간담회",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204172000001",
+       "audio": "audio/politics-male-202612051057-035.mp3",
+       "duration": 16.7
+      },
+      {
+       "title": "김민석, ‘정년연장발’ 청년 일자리 감소 논란에 “상생 해법 최선”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290525.html",
+       "audio": "audio/politics-male-202612051057-036.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "강금실 \"한미정보동맹 강화…한반도 긴장완화 中역할도 견인\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204166800001",
+       "audio": "audio/politics-male-202612051057-037.mp3",
+       "duration": 20.3
+      },
+      {
+       "title": "이 대통령 “수출 1조달러 안주 못해…‘모두의 성장’으로 대전환”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290524.html",
+       "audio": "audio/politics-male-202612051057-038.mp3",
+       "duration": 19.7
+      },
+      {
+       "title": "靑 성평등비서관 이경숙, 복지비서관 최영준…박관천 사의(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204078451001",
+       "audio": "audio/politics-male-202612051057-039.mp3",
+       "duration": 21.5
+      },
+      {
+       "title": "장래 정치 지도자 선호도 한동훈 10%, 오세훈 8%, 조국 6% [갤럽]",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290523.html",
+       "audio": "audio/politics-male-202612051057-040.mp3",
+       "duration": 21.0
+      },
+      {
+       "title": "국정원 \"北 김주애 오빠 있어도 후계자 될 상황 아냐\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204169700001",
+       "audio": "audio/politics-male-202612051057-041.mp3",
+       "duration": 19.1
+      },
+      {
+       "title": "“북 핵잠, 외형은 건조 마무리 단계 추정”…군, 첫 공식 언급",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290521.html",
+       "audio": "audio/politics-male-202612051057-042.mp3",
+       "duration": 19.1
+      },
+      {
+       "title": "정청래 \"盧와 같은 심정…시끄러우니 덮자고 할 수는 없어\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204166600001",
+       "audio": "audio/politics-male-202612051057-043.mp3",
+       "duration": 14.8
+      },
+      {
+       "title": "한미, 7~8일 핵협의그룹 회의…김정은-시진핑 회담 직후 북핵 메시지 주목",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290518.html",
+       "audio": "audio/politics-male-202612051057-044.mp3",
+       "duration": 7.8
+      },
+      {
+       "title": "강경화 대사 \"북미대화 가능성 여전…美, 안보라인 개편에 기대\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204157851504",
+       "audio": "audio/politics-male-202612051057-045.mp3",
+       "duration": 17.3
+      },
+      {
+       "title": "김규하 합참의장 후보자, 재산 9억3천만원 신고",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204162500001",
+       "audio": "audio/politics-male-202612051057-046.mp3",
+       "duration": 14.9
+      },
+      {
+       "title": "정점식 “조희대 탄핵 기각 땐, 민주 의원 전원 사퇴· 정당 해산하라”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290513.html",
+       "audio": "audio/politics-male-202612051057-047.mp3",
+       "duration": 6.7
+      },
+      {
+       "title": "李대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204163100001",
+       "audio": "audio/politics-male-202612051057-048.mp3",
+       "duration": 16.8
+      },
+      {
+       "title": "김규하 합참의장 후보자 “북·중·러 안보협력 강화, 심각하게 보고 있다”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/defense/1290511.html",
+       "audio": "audio/politics-male-202612051057-049.mp3",
+       "duration": 6.6
+      },
+      {
+       "title": "한준호 학력·이력논란 청문 쟁점화…\"여의도 전청조\" vs \"착오\"(종합2보)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204063452001",
+       "audio": "audio/politics-male-202612051057-050.mp3",
+       "duration": 18.1
+      },
+      {
+       "title": "강경화 주미대사 \"북미대화 가능성 여전히 있어…美와 긴밀공조\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204157800504",
+       "audio": "audio/politics-male-202612051057-051.mp3",
+       "duration": 15.7
+      },
+      {
+       "title": "李대통령 \"태권도, 남북 공동 문화유산 등재 방법 찾겠다\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204155100001",
+       "audio": "audio/politics-male-202612051057-052.mp3",
+       "duration": 15.1
+      },
+      {
+       "title": "브런슨 “한·미, 2년 전부터 ‘중·러 개입 대응팀’ 운용…연합연습 상시화해야”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/defense/1290493.html",
+       "audio": "audio/politics-male-202612051057-053.mp3",
+       "duration": 8.1
+      },
+      {
+       "title": "정부24·코레일+에 AI 도입…韓총리 \"공공누리집 과감하게 정비\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154800001",
+       "audio": "audio/politics-male-202612051057-054.mp3",
+       "duration": 17.9
+      },
+      {
+       "title": "張 \"당게 사태 직후 게시판 셧다운 '韓대표 비서실 지시' 확인\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154400001",
+       "audio": "audio/politics-male-202612051057-055.mp3",
+       "duration": 16.2
+      },
+      {
+       "title": "李대통령 \"북미대화 가능성 비롯 평화 불씨 살리기 위해 최선\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204116600001",
+       "audio": "audio/politics-male-202612051057-056.mp3",
+       "duration": 14.9
+      },
+      {
+       "title": "AI 활용곡이 1위하는 시대…저작권법 개정 논의 토론회",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204147800005",
+       "audio": "audio/politics-male-202612051057-057.mp3",
+       "duration": 16.0
+      },
+      {
+       "title": "전북체육회장 선거…정강선 회장·김동진 전 이사 '리턴매치'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204133200055",
+       "audio": "audio/politics-male-202612051057-058.mp3",
+       "duration": 18.9
+      },
+      {
+       "title": "'지선 앞두고 특정 후보 지지 유도 의혹'…강릉시체육회장 기소",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204139100062",
+       "audio": "audio/politics-male-202612051057-059.mp3",
+       "duration": 15.4
+      },
+      {
+       "title": "[쇼츠] 4개국 1천860명 모였다…러시아 맞댄 핀란드서 첫 합동훈련",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204137000704",
+       "audio": "audio/politics-male-202612051057-060.mp3",
+       "duration": 17.9
+      },
+      {
+       "title": "전국 법원장들 '사법권 독립' 논의키로…曺탄핵 입장 낼 듯(종합2보)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204097852004",
+       "audio": "audio/politics-male-202612051057-061.mp3",
+       "duration": 17.3
+      },
+      {
+       "title": "[영상] 러시아와 맞댄 국경 1천340㎞…나토, 핀란드 방어 첫 합동훈련",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204133100704",
+       "audio": "audio/politics-male-202612051057-062.mp3",
+       "duration": 18.5
+      },
+      {
+       "title": "서삼석, 한국후계농업인 선정 국감 우수의원상 수상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204131700054",
+       "audio": "audio/politics-male-202612051057-063.mp3",
+       "duration": 16.9
+      },
+      {
+       "title": "전북대, 방산클러스터 시험평가장비 구축 수행기관 선정",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204132700055",
+       "audio": "audio/politics-male-202612051057-064.mp3",
+       "duration": 16.4
+      },
+      {
+       "title": "대전·세종·충남경찰, 지방선거 선거사범 151명 공소청 송치",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204131500063",
+       "audio": "audio/politics-male-202612051057-065.mp3",
+       "duration": 17.4
+      },
+      {
+       "title": "연말연시 이웃돕기 동참…韓총리, 사랑의열매에 성금 전달",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204125800371",
+       "audio": "audio/politics-male-202612051057-066.mp3",
+       "duration": 14.4
+      },
+      {
+       "title": "한미, 내주 핵협의그룹 회의…북중회담 직후 비핵화 메시지 주목(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204030651504",
+       "audio": "audio/politics-male-202612051057-067.mp3",
+       "duration": 19.0
+      },
+      {
+       "title": "조의장 \"새 형사사법체계 안착\"…법무장관 \"개혁 후퇴않게 유의\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204117600001",
+       "audio": "audio/politics-male-202612051057-068.mp3",
+       "duration": 16.1
+      },
+      {
+       "title": "MB, 張·韓갈등 와중에 \"분수 모르고 대선 생각하는 사람 있어\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204120000001",
+       "audio": "audio/politics-male-202612051057-069.mp3",
+       "duration": 16.8
+      },
+      {
+       "title": "조희대 \"사법부 전례없는 도전…법원 중심 잃으면 법치 흔들려\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204108151004",
+       "audio": "audio/politics-male-202612051057-070.mp3",
+       "duration": 16.2
+      },
+      {
+       "title": "'최민희 딸 결혼 화환요구' 발언 이진숙 위증 혐의 조사 불발(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204105751004",
+       "audio": "audio/politics-male-202612051057-071.mp3",
+       "duration": 16.6
+      },
+      {
+       "title": "[쇼츠] 록히드마틴, 저비용 지상발사형 순항미사일 'JASSM ACE GL' 공개",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204118000704",
+       "audio": "audio/politics-male-202612051057-072.mp3",
+       "duration": 16.8
+      },
+      {
+       "title": "감사원 직원 9명, '文정부 통계조작 감사 징계'에 \"불법·부당\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204110900001",
+       "audio": "audio/politics-male-202612051057-073.mp3",
+       "duration": 15.3
+      },
+      {
+       "title": "'탄핵 우려' 속 법원장들 회동…조희대 \"법원 흔들림 없어야\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204097851004",
+       "audio": "audio/politics-male-202612051057-074.mp3",
+       "duration": 16.4
+      },
+      {
+       "title": "국힘 \"한준호, 여의도 전청조\"…'학력은폐·이력날조 의혹' 공세(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204063451001",
+       "audio": "audio/politics-male-202612051057-075.mp3",
+       "duration": 18.1
+      }
+     ]
+    },
+    "female": {
+     "total_sec": 1300.4,
+     "chunks": [
+      {
+       "title": "정치 뉴스 브리핑",
+       "source": "",
+       "link": "",
+       "audio": "audio/politics-female-202612051057-000.mp3",
+       "duration": 6.0
+      },
+      {
+       "title": "張 \"曺탄핵, 개가 주인을 무는 짓\"…국힘, 경북 영주서 규탄대회(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033551001",
+       "audio": "audio/politics-female-202612051057-001.mp3",
+       "duration": 22.9
+      },
+      {
+       "title": "“더러운…” 한준호 ‘인종 비하’ 발언, 홍콩 언론도 보도",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290670.html",
+       "audio": "audio/politics-female-202612051057-002.mp3",
+       "duration": 20.4
+      },
+      {
+       "title": "李대통령 \"사욕을 가치로 포장…극좌·극우선동 사익 연합 심각\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027651001",
+       "audio": "audio/politics-female-202612051057-003.mp3",
+       "duration": 21.1
+      },
+      {
+       "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 선동 만나 ‘사익 연합’ 심각”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/bluehouse/1290656.html",
+       "audio": "audio/politics-female-202612051057-004.mp3",
+       "duration": 22.0
+      },
+      {
+       "title": "한동훈, 張과 같은날 TK 찾아 \"대충하면 與 못이긴다…합쳐야\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205046500001",
+       "audio": "audio/politics-female-202612051057-005.mp3",
+       "duration": 19.7
+      },
+      {
+       "title": "‘원광보건대 학력 누락’ 한준호, 공무집행방해 등으로 고발당해",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290650.html",
+       "audio": "audio/politics-female-202612051057-006.mp3",
+       "duration": 21.6
+      },
+      {
+       "title": "野 \"韓 학력세탁 고발\"…'연대 출신' 與의원 \"동문 자랑스럽다\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030151001",
+       "audio": "audio/politics-female-202612051057-007.mp3",
+       "duration": 19.9
+      },
+      {
+       "title": "장동혁의 ‘회피 정치’…조작징계·내란 사과 이슈마다 국회 밖으로",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290637.html",
+       "audio": "audio/politics-female-202612051057-008.mp3",
+       "duration": 17.5
+      },
+      {
+       "title": "‘정윤회 문건’ 박관천 경호처 정책관 사직서 제출",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/bluehouse/1290625.html",
+       "audio": "audio/politics-female-202612051057-009.mp3",
+       "duration": 19.7
+      },
+      {
+       "title": "국힘 \"'인생 날조', 한준호 사퇴해야\"…민주 \"저열한 정치공세\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030100001",
+       "audio": "audio/politics-female-202612051057-010.mp3",
+       "duration": 20.8
+      },
+      {
+       "title": "강경화 “북-미 대화 가능성 여전…한미 안보 협의도 재개 기대”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290621.html",
+       "audio": "audio/politics-female-202612051057-011.mp3",
+       "duration": 19.1
+      },
+      {
+       "title": "국힘 \"與, 曺탄핵 기각시 전원 의원직 사퇴·당해산 약속해야\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027500001",
+       "audio": "audio/politics-female-202612051057-012.mp3",
+       "duration": 20.2
+      },
+      {
+       "title": "이 대통령, 내란특수본 방문…“다시는 내란 꿈꿀 수 없도록 수사하라”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290620.html",
+       "audio": "audio/politics-female-202612051057-013.mp3",
+       "duration": 17.9
+      },
+      {
+       "title": "與, 전국법원장회의 성명에 \"사법 독립 명분으로 조희대 비호\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027700001",
+       "audio": "audio/politics-female-202612051057-014.mp3",
+       "duration": 21.6
+      },
+      {
+       "title": "정청래 “김민석 징계 청원, 기각·경고로 끝나면 납득할 당원 있겠나”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/assembly/1290619.html",
+       "audio": "audio/politics-female-202612051057-015.mp3",
+       "duration": 16.4
+      },
+      {
+       "title": "[부고] 김교흥(더불어민주당 국회의원)씨 빙부상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028000001",
+       "audio": "audio/politics-female-202612051057-016.mp3",
+       "duration": 18.3
+      },
+      {
+       "title": "이 대통령 “남북 사이 바늘구멍도 안 놓칠 것…북미 대화 불씨도”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290604.html",
+       "audio": "audio/politics-female-202612051057-017.mp3",
+       "duration": 18.3
+      },
+      {
+       "title": "송민순 “비핵화 사라진 ‘지정학적 마비 시대’…전작권 전환 집중해야”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290582.html",
+       "audio": "audio/politics-female-202612051057-018.mp3",
+       "duration": 17.3
+      },
+      {
+       "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발당해",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025900004",
+       "audio": "audio/politics-female-202612051057-019.mp3",
+       "duration": 33.3
+      },
+      {
+       "title": "이 대통령, 내란 옹호론에 “현 대통령이 사유 없이 계엄해도 되나” 비판",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290580.html",
+       "audio": "audio/politics-female-202612051057-020.mp3",
+       "duration": 23.4
+      },
+      {
+       "title": "또 등장한 '욱일기' 서프보드…서경덕 \"국제 대회서 퇴출해야\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204124900371",
+       "audio": "audio/politics-female-202612051057-021.mp3",
+       "duration": 24.3
+      },
+      {
+       "title": "[뉴스 다이브] 뻔뻔한 ‘내란 부부’의 기도문",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290576.html",
+       "audio": "audio/politics-female-202612051057-022.mp3",
+       "duration": 19.6
+      },
+      {
+       "title": "김포 '평화경제특구 후보지' 선정에 기대감↑…\"자족도시 기회\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204107400065",
+       "audio": "audio/politics-female-202612051057-023.mp3",
+       "duration": 27.4
+      },
+      {
+       "title": "민주, 한준호 ‘학력 누락’ 의혹에 “의식적으로 부풀리는 것과 달라”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/assembly/1290574.html",
+       "audio": "audio/politics-female-202612051057-024.mp3",
+       "duration": 23.4
+      },
+      {
+       "title": "'선거용품 입찰비리' 구속영장 기각…선관위특검 수사 난항(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204178652004",
+       "audio": "audio/politics-female-202612051057-025.mp3",
+       "duration": 22.7
+      },
+      {
+       "title": "이명박, 조희대 탄핵 추진 우회 비판…“요즘 입법기관이 최고 우위”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290573.html",
+       "audio": "audio/politics-female-202612051057-026.mp3",
+       "duration": 21.2
+      },
+      {
+       "title": "'선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204178651004",
+       "audio": "audio/politics-female-202612051057-027.mp3",
+       "duration": 21.3
+      },
+      {
+       "title": "국힘, 한준호에 “의혹 양파 껍질마냥 나와…즉각 사퇴” 맹공",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290571.html",
+       "audio": "audio/politics-female-202612051057-028.mp3",
+       "duration": 19.7
+      },
+      {
+       "title": "[속보] '선거용품 입찰비리' 업체 대표 3명 구속영장 기각",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204178600004",
+       "audio": "audio/politics-female-202612051057-029.mp3",
+       "duration": 16.6
+      },
+      {
+       "title": "한준호 ‘대학 입학, 취업 경력’ 오락가락…“학력 기재 미흡” 사과",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290550.html",
+       "audio": "audio/politics-female-202612051057-030.mp3",
+       "duration": 17.3
+      },
+      {
+       "title": "대미외교 재정비하나…강경화 주미대사 교체 가능성 거론",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204177000001",
+       "audio": "audio/politics-female-202612051057-031.mp3",
+       "duration": 17.8
+      },
+      {
+       "title": "세종 흉기난동범, 피해자 2년간 괴롭혔다…49차례 스토킹",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290540.html",
+       "audio": "audio/politics-female-202612051057-032.mp3",
+       "duration": 15.5
+      },
+      {
+       "title": "張 \"당게 셧다운, 韓대표측 지시 확인\" 韓 \"디도스 점검을 호도\"(종합2보)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154452001",
+       "audio": "audio/politics-female-202612051057-033.mp3",
+       "duration": 17.0
+      },
+      {
+       "title": "강금실, 컨설팅회사 대표직 친언니에게 넘겼다…국정원장 지명 5일 전에",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/defense/1290529.html",
+       "audio": "audio/politics-female-202612051057-034.mp3",
+       "duration": 14.1
+      },
+      {
+       "title": "헌정회, 정치원로·헌법학자 등과 헌법개정 간담회",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204172000001",
+       "audio": "audio/politics-female-202612051057-035.mp3",
+       "duration": 15.1
+      },
+      {
+       "title": "김민석, ‘정년연장발’ 청년 일자리 감소 논란에 “상생 해법 최선”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290525.html",
+       "audio": "audio/politics-female-202612051057-036.mp3",
+       "duration": 14.3
+      },
+      {
+       "title": "강금실 \"한미정보동맹 강화…한반도 긴장완화 中역할도 견인\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204166800001",
+       "audio": "audio/politics-female-202612051057-037.mp3",
+       "duration": 19.5
+      },
+      {
+       "title": "이 대통령 “수출 1조달러 안주 못해…‘모두의 성장’으로 대전환”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290524.html",
+       "audio": "audio/politics-female-202612051057-038.mp3",
+       "duration": 18.5
+      },
+      {
+       "title": "靑 성평등비서관 이경숙, 복지비서관 최영준…박관천 사의(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204078451001",
+       "audio": "audio/politics-female-202612051057-039.mp3",
+       "duration": 21.4
+      },
+      {
+       "title": "장래 정치 지도자 선호도 한동훈 10%, 오세훈 8%, 조국 6% [갤럽]",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290523.html",
+       "audio": "audio/politics-female-202612051057-040.mp3",
+       "duration": 20.1
+      },
+      {
+       "title": "국정원 \"北 김주애 오빠 있어도 후계자 될 상황 아냐\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204169700001",
+       "audio": "audio/politics-female-202612051057-041.mp3",
+       "duration": 18.3
+      },
+      {
+       "title": "“북 핵잠, 외형은 건조 마무리 단계 추정”…군, 첫 공식 언급",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290521.html",
+       "audio": "audio/politics-female-202612051057-042.mp3",
+       "duration": 18.1
+      },
+      {
+       "title": "정청래 \"盧와 같은 심정…시끄러우니 덮자고 할 수는 없어\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204166600001",
+       "audio": "audio/politics-female-202612051057-043.mp3",
+       "duration": 13.0
+      },
+      {
+       "title": "한미, 7~8일 핵협의그룹 회의…김정은-시진핑 회담 직후 북핵 메시지 주목",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290518.html",
+       "audio": "audio/politics-female-202612051057-044.mp3",
+       "duration": 7.0
+      },
+      {
+       "title": "강경화 대사 \"북미대화 가능성 여전…美, 안보라인 개편에 기대\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204157851504",
+       "audio": "audio/politics-female-202612051057-045.mp3",
+       "duration": 15.3
+      },
+      {
+       "title": "김규하 합참의장 후보자, 재산 9억3천만원 신고",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204162500001",
+       "audio": "audio/politics-female-202612051057-046.mp3",
+       "duration": 13.7
+      },
+      {
+       "title": "정점식 “조희대 탄핵 기각 땐, 민주 의원 전원 사퇴· 정당 해산하라”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/politics_general/1290513.html",
+       "audio": "audio/politics-female-202612051057-047.mp3",
+       "duration": 5.6
+      },
+      {
+       "title": "李대통령, 내란특수본 방문…\"누구도 내란 꿈꿀 수 없도록 수사\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204163100001",
+       "audio": "audio/politics-female-202612051057-048.mp3",
+       "duration": 15.1
+      },
+      {
+       "title": "김규하 합참의장 후보자 “북·중·러 안보협력 강화, 심각하게 보고 있다”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/defense/1290511.html",
+       "audio": "audio/politics-female-202612051057-049.mp3",
+       "duration": 6.1
+      },
+      {
+       "title": "한준호 학력·이력논란 청문 쟁점화…\"여의도 전청조\" vs \"착오\"(종합2보)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204063452001",
+       "audio": "audio/politics-female-202612051057-050.mp3",
+       "duration": 15.6
+      },
+      {
+       "title": "강경화 주미대사 \"북미대화 가능성 여전히 있어…美와 긴밀공조\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204157800504",
+       "audio": "audio/politics-female-202612051057-051.mp3",
+       "duration": 14.5
+      },
+      {
+       "title": "李대통령 \"태권도, 남북 공동 문화유산 등재 방법 찾겠다\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204155100001",
+       "audio": "audio/politics-female-202612051057-052.mp3",
+       "duration": 14.0
+      },
+      {
+       "title": "브런슨 “한·미, 2년 전부터 ‘중·러 개입 대응팀’ 운용…연합연습 상시화해야”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/politics/defense/1290493.html",
+       "audio": "audio/politics-female-202612051057-053.mp3",
+       "duration": 6.4
+      },
+      {
+       "title": "정부24·코레일+에 AI 도입…韓총리 \"공공누리집 과감하게 정비\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154800001",
+       "audio": "audio/politics-female-202612051057-054.mp3",
+       "duration": 15.8
+      },
+      {
+       "title": "張 \"당게 사태 직후 게시판 셧다운 '韓대표 비서실 지시' 확인\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154400001",
+       "audio": "audio/politics-female-202612051057-055.mp3",
+       "duration": 14.0
+      },
+      {
+       "title": "李대통령 \"북미대화 가능성 비롯 평화 불씨 살리기 위해 최선\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204116600001",
+       "audio": "audio/politics-female-202612051057-056.mp3",
+       "duration": 14.0
+      },
+      {
+       "title": "AI 활용곡이 1위하는 시대…저작권법 개정 논의 토론회",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204147800005",
+       "audio": "audio/politics-female-202612051057-057.mp3",
+       "duration": 14.1
+      },
+      {
+       "title": "전북체육회장 선거…정강선 회장·김동진 전 이사 '리턴매치'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204133200055",
+       "audio": "audio/politics-female-202612051057-058.mp3",
+       "duration": 15.6
+      },
+      {
+       "title": "'지선 앞두고 특정 후보 지지 유도 의혹'…강릉시체육회장 기소",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204139100062",
+       "audio": "audio/politics-female-202612051057-059.mp3",
+       "duration": 14.7
+      },
+      {
+       "title": "[쇼츠] 4개국 1천860명 모였다…러시아 맞댄 핀란드서 첫 합동훈련",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204137000704",
+       "audio": "audio/politics-female-202612051057-060.mp3",
+       "duration": 15.5
+      },
+      {
+       "title": "전국 법원장들 '사법권 독립' 논의키로…曺탄핵 입장 낼 듯(종합2보)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204097852004",
+       "audio": "audio/politics-female-202612051057-061.mp3",
+       "duration": 15.8
+      },
+      {
+       "title": "[영상] 러시아와 맞댄 국경 1천340㎞…나토, 핀란드 방어 첫 합동훈련",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204133100704",
+       "audio": "audio/politics-female-202612051057-062.mp3",
+       "duration": 16.2
+      },
+      {
+       "title": "서삼석, 한국후계농업인 선정 국감 우수의원상 수상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204131700054",
+       "audio": "audio/politics-female-202612051057-063.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "전북대, 방산클러스터 시험평가장비 구축 수행기관 선정",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204132700055",
+       "audio": "audio/politics-female-202612051057-064.mp3",
+       "duration": 14.9
+      },
+      {
+       "title": "대전·세종·충남경찰, 지방선거 선거사범 151명 공소청 송치",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204131500063",
+       "audio": "audio/politics-female-202612051057-065.mp3",
+       "duration": 16.2
+      },
+      {
+       "title": "연말연시 이웃돕기 동참…韓총리, 사랑의열매에 성금 전달",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204125800371",
+       "audio": "audio/politics-female-202612051057-066.mp3",
+       "duration": 13.4
+      },
+      {
+       "title": "한미, 내주 핵협의그룹 회의…북중회담 직후 비핵화 메시지 주목(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204030651504",
+       "audio": "audio/politics-female-202612051057-067.mp3",
+       "duration": 16.8
+      },
+      {
+       "title": "조의장 \"새 형사사법체계 안착\"…법무장관 \"개혁 후퇴않게 유의\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204117600001",
+       "audio": "audio/politics-female-202612051057-068.mp3",
+       "duration": 15.1
+      },
+      {
+       "title": "MB, 張·韓갈등 와중에 \"분수 모르고 대선 생각하는 사람 있어\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204120000001",
+       "audio": "audio/politics-female-202612051057-069.mp3",
+       "duration": 15.1
+      },
+      {
+       "title": "조희대 \"사법부 전례없는 도전…법원 중심 잃으면 법치 흔들려\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204108151004",
+       "audio": "audio/politics-female-202612051057-070.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "'최민희 딸 결혼 화환요구' 발언 이진숙 위증 혐의 조사 불발(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204105751004",
+       "audio": "audio/politics-female-202612051057-071.mp3",
+       "duration": 14.7
+      },
+      {
+       "title": "[쇼츠] 록히드마틴, 저비용 지상발사형 순항미사일 'JASSM ACE GL' 공개",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204118000704",
+       "audio": "audio/politics-female-202612051057-072.mp3",
+       "duration": 16.8
+      },
+      {
+       "title": "감사원 직원 9명, '文정부 통계조작 감사 징계'에 \"불법·부당\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204110900001",
+       "audio": "audio/politics-female-202612051057-073.mp3",
+       "duration": 14.2
+      },
+      {
+       "title": "'탄핵 우려' 속 법원장들 회동…조희대 \"법원 흔들림 없어야\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204097851004",
+       "audio": "audio/politics-female-202612051057-074.mp3",
+       "duration": 15.2
+      },
+      {
+       "title": "국힘 \"한준호, 여의도 전청조\"…'학력은폐·이력날조 의혹' 공세(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204063451001",
+       "audio": "audio/politics-female-202612051057-075.mp3",
+       "duration": 15.8
+      }
+     ]
+    }
+   }
+  },
+  "economy": {
+   "label": "경제",
+   "updated_at": "2026-12-05T11:04:41.419754+00:00",
+   "voices": {
+    "male": {
+     "total_sec": 832.3,
+     "chunks": [
+      {
+       "title": "경제 뉴스 브리핑",
+       "source": "",
+       "link": "",
+       "audio": "audio/economy-male-202612051057-000.mp3",
+       "duration": 6.6
+      },
+      {
+       "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205049800030",
+       "audio": "audio/economy-male-202612051057-001.mp3",
+       "duration": 15.4
+      },
+      {
+       "title": "비트코인, 6천만원 밑까지 추락…AI·양자컴의 가상자산 암호 해독 공포",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/finance/1290663.html",
+       "audio": "audio/economy-male-202612051057-002.mp3",
+       "duration": 8.0
+      },
+      {
+       "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204169900051",
+       "audio": "audio/economy-male-202612051057-003.mp3",
+       "duration": 15.9
+      },
+      {
+       "title": "세계식량가격지수 두 달 연속 하락…설탕 가격 9.7% 내려",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205035000030",
+       "audio": "audio/economy-male-202612051057-004.mp3",
+       "duration": 17.0
+      },
+      {
+       "title": "송미령 장관 \"화천, 지역자산 활용 기본소득 모범 사례\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205021000030",
+       "audio": "audio/economy-male-202612051057-005.mp3",
+       "duration": 15.2
+      },
+      {
+       "title": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028900530",
+       "audio": "audio/economy-male-202612051057-006.mp3",
+       "duration": 14.3
+      },
+      {
+       "title": "'장기·경력'서 '일 경험·포용'으로…변화하는 코이카 해외봉사",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025700371",
+       "audio": "audio/economy-male-202612051057-007.mp3",
+       "duration": 15.6
+      },
+      {
+       "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205026100011",
+       "audio": "audio/economy-male-202612051057-008.mp3",
+       "duration": 10.8
+      },
+      {
+       "title": "화천군, 캄보디아와 계절근로자 협약…농촌 인력난 해소",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204135400062",
+       "audio": "audio/economy-male-202612051057-009.mp3",
+       "duration": 14.9
+      },
+      {
+       "title": "용인시, 민선9기 일자리 창출 목표 10만2천개…8기보다 7천개↑",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204044800061",
+       "audio": "audio/economy-male-202612051057-010.mp3",
+       "duration": 14.9
+      },
+      {
+       "title": "정부 반도체 지원금은 ‘그림에 떡’…소부장기업 “설비투자 보조금 필요”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/economy_general/1290596.html",
+       "audio": "audio/economy-male-202612051057-011.mp3",
+       "duration": 6.7
+      },
+      {
+       "title": "[바이오사이언스] 식약처 신속심사로 4년간 혁신의약품 62개 허가",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154300017",
+       "audio": "audio/economy-male-202612051057-012.mp3",
+       "duration": 16.8
+      },
+      {
+       "title": "전북외국인노동자지원센터 전국평가 1위…국비 6억 확보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205022200055",
+       "audio": "audio/economy-male-202612051057-013.mp3",
+       "duration": 16.9
+      },
+      {
+       "title": "안산시, 내년 8국 체제로 첫 조직 개편…미래산업국 등 신설",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204135900061",
+       "audio": "audio/economy-male-202612051057-014.mp3",
+       "duration": 16.0
+      },
+      {
+       "title": "\"트럼프 2기 미국 달러정책 변화…강달러서 외환시장 개입으로\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204165500002",
+       "audio": "audio/economy-male-202612051057-015.mp3",
+       "duration": 15.3
+      },
+      {
+       "title": "부산은행, 유소년 야구 발전 후원금 3천만원 전달",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205020200051",
+       "audio": "audio/economy-male-202612051057-016.mp3",
+       "duration": 14.7
+      },
+      {
+       "title": "비트코인 급락에 유통량 58% 손실권…보유 지갑 43%도 손실",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204162200002",
+       "audio": "audio/economy-male-202612051057-017.mp3",
+       "duration": 17.3
+      },
+      {
+       "title": "3분기 금융·부동산 중심 서비스업 대출 21.4조↑...4년 만에 최대",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/economy_general/1290562.html",
+       "audio": "audio/economy-male-202612051057-018.mp3",
+       "duration": 6.8
+      },
+      {
+       "title": "통합논의 공식화에 부산·경남은행 미묘한 입창 차이",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204096100051",
+       "audio": "audio/economy-male-202612051057-019.mp3",
+       "duration": 12.9
+      },
+      {
+       "title": "한-메르코수르 무역협정 협상 5년만에 재개 결정",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205018500003",
+       "audio": "audio/economy-male-202612051057-020.mp3",
+       "duration": 15.5
+      },
+      {
+       "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154600003",
+       "audio": "audio/economy-male-202612051057-021.mp3",
+       "duration": 16.9
+      },
+      {
+       "title": "농진원，버섯 부산재 포장재로 스티로폼 대체소재 개발",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204032100055",
+       "audio": "audio/economy-male-202612051057-022.mp3",
+       "duration": 17.2
+      },
+      {
+       "title": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205016000002",
+       "audio": "audio/economy-male-202612051057-023.mp3",
+       "duration": 17.1
+      },
+      {
+       "title": "[우분투칼럼] 나이지리아 가스관 두 길…사하라인가 대서양인가",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261203118300898",
+       "audio": "audio/economy-male-202612051057-024.mp3",
+       "duration": 18.0
+      },
+      {
+       "title": "[신상잇슈] 하이트진로 '일품진로 겨울 에디션'·파리바게뜨 '베리밤'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204108600030",
+       "audio": "audio/economy-male-202612051057-025.mp3",
+       "duration": 16.0
+      },
+      {
+       "title": "청년 가구 빚 1억 넘었다…“주택 구입·전월세 보증금 대출 특히 증가”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/economy_general/1290448.html",
+       "audio": "audio/economy-male-202612051057-026.mp3",
+       "duration": 6.9
+      },
+      {
+       "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205007500071",
+       "audio": "audio/economy-male-202612051057-027.mp3",
+       "duration": 18.4
+      },
+      {
+       "title": "201.5조 미래대응기금 출범…‘쌈짓돈 논란’ 정부 증액재량, 절반 줄여 5.8조",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/economy_general/1290446.html",
+       "audio": "audio/economy-male-202612051057-028.mp3",
+       "duration": 9.0
+      },
+      {
+       "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204140400003",
+       "audio": "audio/economy-male-202612051057-029.mp3",
+       "duration": 12.1
+      },
+      {
+       "title": "주유소 기름값 29주째 하락…서울 3주 연속 평균 1천800원대",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204143000003",
+       "audio": "audio/economy-male-202612051057-030.mp3",
+       "duration": 17.2
+      },
+      {
+       "title": "'즉시연금' 분쟁 마무리…생보사 370억 보상·300억 기금조성",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204169200002",
+       "audio": "audio/economy-male-202612051057-031.mp3",
+       "duration": 16.1
+      },
+      {
+       "title": "‘SK 3세’ 최윤정, 대리급 입사 9년 만에 경영 전면에…‘승계 밑그림’ 해석도",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/marketing/1290426.html",
+       "audio": "audio/economy-male-202612051057-032.mp3",
+       "duration": 7.5
+      },
+      {
+       "title": "F&F \"센트로이드서 테일러메이드 주식양도 통지…우선매수 검토\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204168700030",
+       "audio": "audio/economy-male-202612051057-033.mp3",
+       "duration": 16.6
+      },
+      {
+       "title": "쿠팡이츠, 한집배달비 할인 종료…지역별 890∼1천490원 적용",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204165300030",
+       "audio": "audio/economy-male-202612051057-034.mp3",
+       "duration": 17.2
+      },
+      {
+       "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204130700002",
+       "audio": "audio/economy-male-202612051057-035.mp3",
+       "duration": 21.0
+      },
+      {
+       "title": "외국인 5일째 코스피 ‘사자’…“추세적 반등” vs “약세장 일시 반등” 엇갈려",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/finance/1290417.html",
+       "audio": "audio/economy-male-202612051057-036.mp3",
+       "duration": 7.2
+      },
+      {
+       "title": "코카콜라음료, 3년 연속 희망퇴직 실시…전 직군 대상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204159800030",
+       "audio": "audio/economy-male-202612051057-037.mp3",
+       "duration": 11.4
+      },
+      {
+       "title": "서울전자통신, 151억원 제3자 배정 유상증자",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204161200008",
+       "audio": "audio/economy-male-202612051057-038.mp3",
+       "duration": 17.2
+      },
+      {
+       "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204147300011",
+       "audio": "audio/economy-male-202612051057-039.mp3",
+       "duration": 10.7
+      },
+      {
+       "title": "인천·경기·강원 '평화지대 상생발전' 협약…동서고속도로 박차(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204035451065",
+       "audio": "audio/economy-male-202612051057-040.mp3",
+       "duration": 19.1
+      },
+      {
+       "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204156900002",
+       "audio": "audio/economy-male-202612051057-041.mp3",
+       "duration": 16.9
+      },
+      {
+       "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204155900002",
+       "audio": "audio/economy-male-202612051057-042.mp3",
+       "duration": 6.9
+      },
+      {
+       "title": "보조금 받고 폐업·사업 미이행…영월군, 지원기업 일제 점검",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204155000062",
+       "audio": "audio/economy-male-202612051057-043.mp3",
+       "duration": 15.8
+      },
+      {
+       "title": "다시 문 연 영월 상동광산…2030년 고용 300명 이상 목표",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154100062",
+       "audio": "audio/economy-male-202612051057-044.mp3",
+       "duration": 15.5
+      },
+      {
+       "title": "디에이치 반포124 분양가 평당 9천768만원…분상제 역대 최고",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204152700003",
+       "audio": "audio/economy-male-202612051057-045.mp3",
+       "duration": 18.1
+      },
+      {
+       "title": "한국 조선업 11월 수주 점유율 14%로 1년 새 반토막…중국은 81%",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204147700003",
+       "audio": "audio/economy-male-202612051057-046.mp3",
+       "duration": 14.7
+      },
+      {
+       "title": "강원도·지방세연구원, 골프장 과세체계 개편 포럼 개최",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204148800062",
+       "audio": "audio/economy-male-202612051057-047.mp3",
+       "duration": 13.9
+      },
+      {
+       "title": "AI 활용곡이 1위하는 시대…저작권법 개정 논의 토론회",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204147800005",
+       "audio": "audio/economy-male-202612051057-048.mp3",
+       "duration": 16.0
+      },
+      {
+       "title": "삼양, 업계 첫 '10억달러 수출탑' 수상…에이피알, 7억달러 수출(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204072351030",
+       "audio": "audio/economy-male-202612051057-049.mp3",
+       "duration": 17.6
+      },
+      {
+       "title": "초광역특구법 노동 특례 '평행선'…노사정, 다시 머리를 맞댄다",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204143600530",
+       "audio": "audio/economy-male-202612051057-050.mp3",
+       "duration": 15.3
+      },
+      {
+       "title": "전남광주시, 무안 국가산단 조성 총력…'군 공항 합의 이행'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204144400054",
+       "audio": "audio/economy-male-202612051057-051.mp3",
+       "duration": 16.5
+      },
+      {
+       "title": "국세청이 뽑은 'K-술' 13종…더현대서울서 맛본다",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204050000002",
+       "audio": "audio/economy-male-202612051057-052.mp3",
+       "duration": 12.8
+      },
+      {
+       "title": "LS ELECTRIC \"엘에스파워솔루션 주식 592억원에 추가취득\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204142800008",
+       "audio": "audio/economy-male-202612051057-053.mp3",
+       "duration": 17.1
+      },
+      {
+       "title": "[과학스냅] 원안위, 관계기관들과 방사성폐기물 처분 논의",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204132000017",
+       "audio": "audio/economy-male-202612051057-054.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "국고채 금리 하락 전환…코스피 급락속 위험회피(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204140651008",
+       "audio": "audio/economy-male-202612051057-055.mp3",
+       "duration": 10.2
+      },
+      {
+       "title": "식약처, 신고없이 판매한 냉동 브로콜리믹스 회수 조치",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204129100017",
+       "audio": "audio/economy-male-202612051057-056.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "NH증권, 고객 2천800여명 계좌번호 등 추가 유출 확인",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204134700008",
+       "audio": "audio/economy-male-202612051057-057.mp3",
+       "duration": 15.5
+      }
+     ]
+    },
+    "female": {
+     "total_sec": 753.6,
+     "chunks": [
+      {
+       "title": "경제 뉴스 브리핑",
+       "source": "",
+       "link": "",
+       "audio": "audio/economy-female-202612051057-000.mp3",
+       "duration": 5.9
+      },
+      {
+       "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205049800030",
+       "audio": "audio/economy-female-202612051057-001.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "비트코인, 6천만원 밑까지 추락…AI·양자컴의 가상자산 암호 해독 공포",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/finance/1290663.html",
+       "audio": "audio/economy-female-202612051057-002.mp3",
+       "duration": 6.9
+      },
+      {
+       "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204169900051",
+       "audio": "audio/economy-female-202612051057-003.mp3",
+       "duration": 14.7
+      },
+      {
+       "title": "세계식량가격지수 두 달 연속 하락…설탕 가격 9.7% 내려",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205035000030",
+       "audio": "audio/economy-female-202612051057-004.mp3",
+       "duration": 15.7
+      },
+      {
+       "title": "송미령 장관 \"화천, 지역자산 활용 기본소득 모범 사례\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205021000030",
+       "audio": "audio/economy-female-202612051057-005.mp3",
+       "duration": 13.8
+      },
+      {
+       "title": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028900530",
+       "audio": "audio/economy-female-202612051057-006.mp3",
+       "duration": 12.9
+      },
+      {
+       "title": "'장기·경력'서 '일 경험·포용'으로…변화하는 코이카 해외봉사",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025700371",
+       "audio": "audio/economy-female-202612051057-007.mp3",
+       "duration": 14.2
+      },
+      {
+       "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205026100011",
+       "audio": "audio/economy-female-202612051057-008.mp3",
+       "duration": 8.9
+      },
+      {
+       "title": "화천군, 캄보디아와 계절근로자 협약…농촌 인력난 해소",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204135400062",
+       "audio": "audio/economy-female-202612051057-009.mp3",
+       "duration": 13.7
+      },
+      {
+       "title": "용인시, 민선9기 일자리 창출 목표 10만2천개…8기보다 7천개↑",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204044800061",
+       "audio": "audio/economy-female-202612051057-010.mp3",
+       "duration": 13.1
+      },
+      {
+       "title": "정부 반도체 지원금은 ‘그림에 떡’…소부장기업 “설비투자 보조금 필요”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/economy_general/1290596.html",
+       "audio": "audio/economy-female-202612051057-011.mp3",
+       "duration": 5.5
+      },
+      {
+       "title": "[바이오사이언스] 식약처 신속심사로 4년간 혁신의약품 62개 허가",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154300017",
+       "audio": "audio/economy-female-202612051057-012.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "전북외국인노동자지원센터 전국평가 1위…국비 6억 확보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205022200055",
+       "audio": "audio/economy-female-202612051057-013.mp3",
+       "duration": 15.5
+      },
+      {
+       "title": "안산시, 내년 8국 체제로 첫 조직 개편…미래산업국 등 신설",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204135900061",
+       "audio": "audio/economy-female-202612051057-014.mp3",
+       "duration": 14.9
+      },
+      {
+       "title": "\"트럼프 2기 미국 달러정책 변화…강달러서 외환시장 개입으로\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204165500002",
+       "audio": "audio/economy-female-202612051057-015.mp3",
+       "duration": 13.4
+      },
+      {
+       "title": "부산은행, 유소년 야구 발전 후원금 3천만원 전달",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205020200051",
+       "audio": "audio/economy-female-202612051057-016.mp3",
+       "duration": 14.1
+      },
+      {
+       "title": "비트코인 급락에 유통량 58% 손실권…보유 지갑 43%도 손실",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204162200002",
+       "audio": "audio/economy-female-202612051057-017.mp3",
+       "duration": 16.2
+      },
+      {
+       "title": "3분기 금융·부동산 중심 서비스업 대출 21.4조↑...4년 만에 최대",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/economy_general/1290562.html",
+       "audio": "audio/economy-female-202612051057-018.mp3",
+       "duration": 6.4
+      },
+      {
+       "title": "통합논의 공식화에 부산·경남은행 미묘한 입창 차이",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204096100051",
+       "audio": "audio/economy-female-202612051057-019.mp3",
+       "duration": 13.0
+      },
+      {
+       "title": "한-메르코수르 무역협정 협상 5년만에 재개 결정",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205018500003",
+       "audio": "audio/economy-female-202612051057-020.mp3",
+       "duration": 13.9
+      },
+      {
+       "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154600003",
+       "audio": "audio/economy-female-202612051057-021.mp3",
+       "duration": 14.9
+      },
+      {
+       "title": "농진원，버섯 부산재 포장재로 스티로폼 대체소재 개발",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204032100055",
+       "audio": "audio/economy-female-202612051057-022.mp3",
+       "duration": 14.4
+      },
+      {
+       "title": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205016000002",
+       "audio": "audio/economy-female-202612051057-023.mp3",
+       "duration": 15.2
+      },
+      {
+       "title": "[우분투칼럼] 나이지리아 가스관 두 길…사하라인가 대서양인가",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261203118300898",
+       "audio": "audio/economy-female-202612051057-024.mp3",
+       "duration": 16.3
+      },
+      {
+       "title": "[신상잇슈] 하이트진로 '일품진로 겨울 에디션'·파리바게뜨 '베리밤'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204108600030",
+       "audio": "audio/economy-female-202612051057-025.mp3",
+       "duration": 15.4
+      },
+      {
+       "title": "청년 가구 빚 1억 넘었다…“주택 구입·전월세 보증금 대출 특히 증가”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/economy_general/1290448.html",
+       "audio": "audio/economy-female-202612051057-026.mp3",
+       "duration": 5.7
+      },
+      {
+       "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205007500071",
+       "audio": "audio/economy-female-202612051057-027.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "201.5조 미래대응기금 출범…‘쌈짓돈 논란’ 정부 증액재량, 절반 줄여 5.8조",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/economy_general/1290446.html",
+       "audio": "audio/economy-female-202612051057-028.mp3",
+       "duration": 7.7
+      },
+      {
+       "title": "[부동산캘린더] 내주 세종스마트시티 엘 수자인 등 9천666가구 분양",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204140400003",
+       "audio": "audio/economy-female-202612051057-029.mp3",
+       "duration": 11.8
+      },
+      {
+       "title": "주유소 기름값 29주째 하락…서울 3주 연속 평균 1천800원대",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204143000003",
+       "audio": "audio/economy-female-202612051057-030.mp3",
+       "duration": 16.0
+      },
+      {
+       "title": "'즉시연금' 분쟁 마무리…생보사 370억 보상·300억 기금조성",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204169200002",
+       "audio": "audio/economy-female-202612051057-031.mp3",
+       "duration": 15.4
+      },
+      {
+       "title": "‘SK 3세’ 최윤정, 대리급 입사 9년 만에 경영 전면에…‘승계 밑그림’ 해석도",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/marketing/1290426.html",
+       "audio": "audio/economy-female-202612051057-032.mp3",
+       "duration": 7.1
+      },
+      {
+       "title": "F&F \"센트로이드서 테일러메이드 주식양도 통지…우선매수 검토\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204168700030",
+       "audio": "audio/economy-female-202612051057-033.mp3",
+       "duration": 14.8
+      },
+      {
+       "title": "쿠팡이츠, 한집배달비 할인 종료…지역별 890∼1천490원 적용",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204165300030",
+       "audio": "audio/economy-female-202612051057-034.mp3",
+       "duration": 15.7
+      },
+      {
+       "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204130700002",
+       "audio": "audio/economy-female-202612051057-035.mp3",
+       "duration": 18.2
+      },
+      {
+       "title": "외국인 5일째 코스피 ‘사자’…“추세적 반등” vs “약세장 일시 반등” 엇갈려",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/economy/finance/1290417.html",
+       "audio": "audio/economy-female-202612051057-036.mp3",
+       "duration": 6.2
+      },
+      {
+       "title": "코카콜라음료, 3년 연속 희망퇴직 실시…전 직군 대상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204159800030",
+       "audio": "audio/economy-female-202612051057-037.mp3",
+       "duration": 9.8
+      },
+      {
+       "title": "서울전자통신, 151억원 제3자 배정 유상증자",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204161200008",
+       "audio": "audio/economy-female-202612051057-038.mp3",
+       "duration": 16.2
+      },
+      {
+       "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204147300011",
+       "audio": "audio/economy-female-202612051057-039.mp3",
+       "duration": 8.8
+      },
+      {
+       "title": "인천·경기·강원 '평화지대 상생발전' 협약…동서고속도로 박차(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204035451065",
+       "audio": "audio/economy-female-202612051057-040.mp3",
+       "duration": 15.7
+      },
+      {
+       "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204156900002",
+       "audio": "audio/economy-female-202612051057-041.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204155900002",
+       "audio": "audio/economy-female-202612051057-042.mp3",
+       "duration": 5.7
+      },
+      {
+       "title": "보조금 받고 폐업·사업 미이행…영월군, 지원기업 일제 점검",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204155000062",
+       "audio": "audio/economy-female-202612051057-043.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "다시 문 연 영월 상동광산…2030년 고용 300명 이상 목표",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204154100062",
+       "audio": "audio/economy-female-202612051057-044.mp3",
+       "duration": 14.8
+      },
+      {
+       "title": "디에이치 반포124 분양가 평당 9천768만원…분상제 역대 최고",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204152700003",
+       "audio": "audio/economy-female-202612051057-045.mp3",
+       "duration": 17.2
+      },
+      {
+       "title": "한국 조선업 11월 수주 점유율 14%로 1년 새 반토막…중국은 81%",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204147700003",
+       "audio": "audio/economy-female-202612051057-046.mp3",
+       "duration": 14.4
+      },
+      {
+       "title": "강원도·지방세연구원, 골프장 과세체계 개편 포럼 개최",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204148800062",
+       "audio": "audio/economy-female-202612051057-047.mp3",
+       "duration": 12.8
+      },
+      {
+       "title": "AI 활용곡이 1위하는 시대…저작권법 개정 논의 토론회",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204147800005",
+       "audio": "audio/economy-female-202612051057-048.mp3",
+       "duration": 14.1
+      },
+      {
+       "title": "삼양, 업계 첫 '10억달러 수출탑' 수상…에이피알, 7억달러 수출(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204072351030",
+       "audio": "audio/economy-female-202612051057-049.mp3",
+       "duration": 15.5
+      },
+      {
+       "title": "초광역특구법 노동 특례 '평행선'…노사정, 다시 머리를 맞댄다",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204143600530",
+       "audio": "audio/economy-female-202612051057-050.mp3",
+       "duration": 13.8
+      },
+      {
+       "title": "전남광주시, 무안 국가산단 조성 총력…'군 공항 합의 이행'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204144400054",
+       "audio": "audio/economy-female-202612051057-051.mp3",
+       "duration": 14.2
+      },
+      {
+       "title": "국세청이 뽑은 'K-술' 13종…더현대서울서 맛본다",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204050000002",
+       "audio": "audio/economy-female-202612051057-052.mp3",
+       "duration": 12.0
+      },
+      {
+       "title": "LS ELECTRIC \"엘에스파워솔루션 주식 592억원에 추가취득\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204142800008",
+       "audio": "audio/economy-female-202612051057-053.mp3",
+       "duration": 15.5
+      },
+      {
+       "title": "[과학스냅] 원안위, 관계기관들과 방사성폐기물 처분 논의",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204132000017",
+       "audio": "audio/economy-female-202612051057-054.mp3",
+       "duration": 14.1
+      },
+      {
+       "title": "국고채 금리 하락 전환…코스피 급락속 위험회피(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204140651008",
+       "audio": "audio/economy-female-202612051057-055.mp3",
+       "duration": 8.5
+      },
+      {
+       "title": "식약처, 신고없이 판매한 냉동 브로콜리믹스 회수 조치",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204129100017",
+       "audio": "audio/economy-female-202612051057-056.mp3",
+       "duration": 13.9
+      },
+      {
+       "title": "NH증권, 고객 2천800여명 계좌번호 등 추가 유출 확인",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204134700008",
+       "audio": "audio/economy-female-202612051057-057.mp3",
+       "duration": 14.9
+      }
+     ]
+    }
+   }
+  },
+  "society": {
+   "label": "사회",
+   "updated_at": "2026-12-05T11:05:51.076802+00:00",
+   "voices": {
+    "male": {
+     "total_sec": 806.2,
+     "chunks": [
+      {
+       "title": "사회 뉴스 브리핑",
+       "source": "",
+       "link": "",
+       "audio": "audio/society-male-202612051057-000.mp3",
+       "duration": 6.5
+      },
+      {
+       "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205049800030",
+       "audio": "audio/society-male-202612051057-001.mp3",
+       "duration": 15.4
+      },
+      {
+       "title": "부산 서부 등 3곳 강풍주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205049500527",
+       "audio": "audio/society-male-202612051057-002.mp3",
+       "duration": 11.0
+      },
+      {
+       "title": "“머리카락은 안 들켜, 카메라 고정”…이번엔 내신 시험 ‘AI 커닝’ 글 논란",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290667.html",
+       "audio": "audio/society-male-202612051057-003.mp3",
+       "duration": 7.2
+      },
+      {
+       "title": "거제 앞바다·경남 남해안에 풍랑주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205049400527",
+       "audio": "audio/society-male-202612051057-004.mp3",
+       "duration": 13.3
+      },
+      {
+       "title": "토스트 굽는 영상 하나로 1000만뷰… 본사, 알바생에 500만원 쐈다",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290665.html",
+       "audio": "audio/society-male-202612051057-005.mp3",
+       "duration": 7.5
+      },
+      {
+       "title": "제주 일최고기온 25.2도…90년만에 12월 기준 역대 가장 따듯",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205049100056",
+       "audio": "audio/society-male-202612051057-006.mp3",
+       "duration": 16.8
+      },
+      {
+       "title": "지붕 날아가고 이정표 부러지고…제주서 강풍 피해 속출",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205047300056",
+       "audio": "audio/society-male-202612051057-007.mp3",
+       "duration": 14.1
+      },
+      {
+       "title": "성교육 중 “성관계 뒤 여친 안아줘라” 말한 중학교 교사, 항소심서 무죄",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290652.html",
+       "audio": "audio/society-male-202612051057-008.mp3",
+       "duration": 6.6
+      },
+      {
+       "title": "세차게 내린 겨울비…수원·파주 등 수도권 12월 일강수량 경신",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205046700061",
+       "audio": "audio/society-male-202612051057-009.mp3",
+       "duration": 14.8
+      },
+      {
+       "title": "남해 동부 먼바다 등 3곳 풍랑주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205046200527",
+       "audio": "audio/society-male-202612051057-010.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "형광펜, 색연필, 지우개 모두 금지…내달 변호사 시험 부정행위 막기 안간힘",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290649.html",
+       "audio": "audio/society-male-202612051057-011.mp3",
+       "duration": 8.7
+      },
+      {
+       "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205045000030",
+       "audio": "audio/society-male-202612051057-012.mp3",
+       "duration": 13.9
+      },
+      {
+       "title": "전북 돌풍·번개 동반한 비…6일까지 많은 곳 100㎜ 이상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205044500055",
+       "audio": "audio/society-male-202612051057-013.mp3",
+       "duration": 12.6
+      },
+      {
+       "title": "영동·중앙고속도로 잇단 빗길 사고…차량 전도·추돌",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205044300062",
+       "audio": "audio/society-male-202612051057-014.mp3",
+       "duration": 11.4
+      },
+      {
+       "title": "AI 곡 첫 음방 1위, 그럼 연말 시상식 트로피는 누가…인공지능? 기획자?",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290638.html",
+       "audio": "audio/society-male-202612051057-015.mp3",
+       "duration": 9.1
+      },
+      {
+       "title": "부산 아파트서 불…50대 남성 1명 중상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205042200051",
+       "audio": "audio/society-male-202612051057-016.mp3",
+       "duration": 12.3
+      },
+      {
+       "title": "“혈행개선!” 약인 척하는 ‘알부민’…“달걀흰자서 추출한 일반식품일 뿐”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/health/1290631.html",
+       "audio": "audio/society-male-202612051057-017.mp3",
+       "duration": 7.3
+      },
+      {
+       "title": "서해안고속도로서 빗길 감속 차량 3대 추돌…2명 다쳐",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205041700063",
+       "audio": "audio/society-male-202612051057-018.mp3",
+       "duration": 15.5
+      },
+      {
+       "title": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205039600004",
+       "audio": "audio/society-male-202612051057-019.mp3",
+       "duration": 14.9
+      },
+      {
+       "title": "[충북소식] 구세군 자선냄비 시종식…24일까지 2억원 모금",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205040500064",
+       "audio": "audio/society-male-202612051057-020.mp3",
+       "duration": 15.6
+      },
+      {
+       "title": "충남 태안 호우주의보 해제",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205040300527",
+       "audio": "audio/society-male-202612051057-021.mp3",
+       "duration": 9.2
+      },
+      {
+       "title": "민주화 후 정치개혁 추적…'타협의 정치' 모색한 장훈 교수 별세",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033900505",
+       "audio": "audio/society-male-202612051057-022.mp3",
+       "duration": 16.2
+      },
+      {
+       "title": "“어디서 나대냐”…연고전서 ‘학생 폭행 혐의’ 전 연세체육회 임원, 맞고소까지",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290614.html",
+       "audio": "audio/society-male-202612051057-023.mp3",
+       "duration": 8.2
+      },
+      {
+       "title": "전남광주서 고속도로 사고 잇따라…1명 경상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205038800054",
+       "audio": "audio/society-male-202612051057-024.mp3",
+       "duration": 15.5
+      },
+      {
+       "title": "윤석열 ‘평양 무인기’ 항소심 징역 23년…“북한 도발 유도하려 한 것”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290610.html",
+       "audio": "audio/society-male-202612051057-025.mp3",
+       "duration": 6.9
+      },
+      {
+       "title": "증평 다가구주택서 가스 폭발 화재…2명 부상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205038400064",
+       "audio": "audio/society-male-202612051057-026.mp3",
+       "duration": 14.4
+      },
+      {
+       "title": "서울버스 통상임금 기준 209시간 근거는…\"기존 노사합의 따라야\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205035600004",
+       "audio": "audio/society-male-202612051057-027.mp3",
+       "duration": 16.4
+      },
+      {
+       "title": "남해 먼바다에 풍랑주의보…제주도산지 등 10곳 강풍주의보 유지",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205037500527",
+       "audio": "audio/society-male-202612051057-028.mp3",
+       "duration": 13.5
+      },
+      {
+       "title": "전남 남해안에 풍랑주의보…전남 서해안 등 7곳 풍랑주의보 유지",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205037400527",
+       "audio": "audio/society-male-202612051057-029.mp3",
+       "duration": 15.1
+      },
+      {
+       "title": "전주 구세군 자선냄비 시종식…31일까지 거점 3곳서 모금",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034800055",
+       "audio": "audio/society-male-202612051057-030.mp3",
+       "duration": 14.3
+      },
+      {
+       "title": "경남교육청, 신규·저연차 교사 토론회…교직 정착·교권 보호",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204140900052",
+       "audio": "audio/society-male-202612051057-031.mp3",
+       "duration": 16.1
+      },
+      {
+       "title": "20·30대 10명 중 6명 \"육아휴직·근로시간 단축 쓰기 어렵다\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025400530",
+       "audio": "audio/society-male-202612051057-032.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "여의도순복음교회, 한부모 20가정에 1천만원 지원",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034200005",
+       "audio": "audio/society-male-202612051057-033.mp3",
+       "duration": 15.5
+      },
+      {
+       "title": "광명 식당서 SUV가 외부 대기실로 돌진…4명 경상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034000061",
+       "audio": "audio/society-male-202612051057-034.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "[부고] 구국모(서울사이버대 수석부총장)씨 모친상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033400505",
+       "audio": "audio/society-male-202612051057-035.mp3",
+       "duration": 25.7
+      },
+      {
+       "title": "서귀포시남부·제주시북부 강풍주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033100527",
+       "audio": "audio/society-male-202612051057-036.mp3",
+       "duration": 11.8
+      },
+      {
+       "title": "승용차 신호등 기둥 충돌 후 화재…\"음주 운전\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205032900063",
+       "audio": "audio/society-male-202612051057-037.mp3",
+       "duration": 14.7
+      },
+      {
+       "title": "[샷!] \"익숙한데 또 낯선 한국\"…'K-일상'의 재발견",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261203127400505",
+       "audio": "audio/society-male-202612051057-038.mp3",
+       "duration": 16.0
+      },
+      {
+       "title": "익산 주택가 주차 전기차 화재…10시간여 만에 완진",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205032200055",
+       "audio": "audio/society-male-202612051057-039.mp3",
+       "duration": 14.1
+      },
+      {
+       "title": "충남 태안에 호우주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205031900527",
+       "audio": "audio/society-male-202612051057-040.mp3",
+       "duration": 9.3
+      },
+      {
+       "title": "거제 캠핑장서 SUV가 앉아있던 아이들 치어 3명 사상(종합2보)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028552057",
+       "audio": "audio/society-male-202612051057-041.mp3",
+       "duration": 16.3
+      },
+      {
+       "title": "[부고] 권은남(민주당 대전시당 공보국장)씨 부친상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030600063",
+       "audio": "audio/society-male-202612051057-042.mp3",
+       "duration": 24.4
+      },
+      {
+       "title": "서귀포시 동부 등 제주 5곳 강풍주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030800527",
+       "audio": "audio/society-male-202612051057-043.mp3",
+       "duration": 15.3
+      },
+      {
+       "title": "남해 먼바다에 풍랑주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030700527",
+       "audio": "audio/society-male-202612051057-044.mp3",
+       "duration": 10.2
+      },
+      {
+       "title": "게이츠재단 서울사무소 개소…\"韓 역량으로 저소득국가에 도움\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205000600530",
+       "audio": "audio/society-male-202612051057-045.mp3",
+       "duration": 14.7
+      },
+      {
+       "title": "다음주 중반까지 강약 반복하며 비…강원영동은 다음 주말까지",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205029900530",
+       "audio": "audio/society-male-202612051057-046.mp3",
+       "duration": 17.0
+      },
+      {
+       "title": "거제 캠핑장서 SUV가 어린이들 치어 1명 사망·2명 부상(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028551057",
+       "audio": "audio/society-male-202612051057-047.mp3",
+       "duration": 16.5
+      },
+      {
+       "title": "부산 도시철도 객실에 라이터로 방화 시도…20대 남성 검거",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205029200051",
+       "audio": "audio/society-male-202612051057-048.mp3",
+       "duration": 16.3
+      },
+      {
+       "title": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028900530",
+       "audio": "audio/society-male-202612051057-049.mp3",
+       "duration": 14.3
+      },
+      {
+       "title": "국힘 \"與, 曺탄핵 기각시 전원 의원직 사퇴·당해산 약속해야\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027500001",
+       "audio": "audio/society-male-202612051057-050.mp3",
+       "duration": 15.2
+      },
+      {
+       "title": "경남 산청군 주택서 화재…60대 거주자 사망",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205029100057",
+       "audio": "audio/society-male-202612051057-051.mp3",
+       "duration": 14.9
+      },
+      {
+       "title": "낚싯배서 보온병에 술 숨겨 마신 60대 적발",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028600055",
+       "audio": "audio/society-male-202612051057-052.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "거제 캠핑장서 SUV가 어린이들 치어 1명 심정지·2명 부상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028500057",
+       "audio": "audio/society-male-202612051057-053.mp3",
+       "duration": 16.2
+      },
+      {
+       "title": "청주교도소 이전 물꼬 트나…보은 이전안 '급부상'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205026600064",
+       "audio": "audio/society-male-202612051057-054.mp3",
+       "duration": 12.6
+      },
+      {
+       "title": "'장기·경력'서 '일 경험·포용'으로…변화하는 코이카 해외봉사",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025700371",
+       "audio": "audio/society-male-202612051057-055.mp3",
+       "duration": 15.6
+      },
+      {
+       "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205026100011",
+       "audio": "audio/society-male-202612051057-056.mp3",
+       "duration": 10.8
+      },
+      {
+       "title": "\"머리카락에 카메라 숨겨\"…고교내신 AI부정 인증글에 경찰 조사",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027000063",
+       "audio": "audio/society-male-202612051057-057.mp3",
+       "duration": 15.7
+      },
+      {
+       "title": "금요일밤 음주운전 646건 적발…연말연시 단속 이어간다",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025500004",
+       "audio": "audio/society-male-202612051057-058.mp3",
+       "duration": 13.6
+      }
+     ]
+    },
+    "female": {
+     "total_sec": 735.3,
+     "chunks": [
+      {
+       "title": "사회 뉴스 브리핑",
+       "source": "",
+       "link": "",
+       "audio": "audio/society-female-202612051057-000.mp3",
+       "duration": 5.9
+      },
+      {
+       "title": "웅진씽크빅, 해킹으로 고객 자녀 이름 등 개인정보 212건 유출",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205049800030",
+       "audio": "audio/society-female-202612051057-001.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "부산 서부 등 3곳 강풍주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205049500527",
+       "audio": "audio/society-female-202612051057-002.mp3",
+       "duration": 10.8
+      },
+      {
+       "title": "“머리카락은 안 들켜, 카메라 고정”…이번엔 내신 시험 ‘AI 커닝’ 글 논란",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290667.html",
+       "audio": "audio/society-female-202612051057-003.mp3",
+       "duration": 6.2
+      },
+      {
+       "title": "거제 앞바다·경남 남해안에 풍랑주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205049400527",
+       "audio": "audio/society-female-202612051057-004.mp3",
+       "duration": 12.4
+      },
+      {
+       "title": "토스트 굽는 영상 하나로 1000만뷰… 본사, 알바생에 500만원 쐈다",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290665.html",
+       "audio": "audio/society-female-202612051057-005.mp3",
+       "duration": 6.7
+      },
+      {
+       "title": "제주 일최고기온 25.2도…90년만에 12월 기준 역대 가장 따듯",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205049100056",
+       "audio": "audio/society-female-202612051057-006.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "지붕 날아가고 이정표 부러지고…제주서 강풍 피해 속출",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205047300056",
+       "audio": "audio/society-female-202612051057-007.mp3",
+       "duration": 13.3
+      },
+      {
+       "title": "성교육 중 “성관계 뒤 여친 안아줘라” 말한 중학교 교사, 항소심서 무죄",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290652.html",
+       "audio": "audio/society-female-202612051057-008.mp3",
+       "duration": 6.0
+      },
+      {
+       "title": "세차게 내린 겨울비…수원·파주 등 수도권 12월 일강수량 경신",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205046700061",
+       "audio": "audio/society-female-202612051057-009.mp3",
+       "duration": 13.4
+      },
+      {
+       "title": "남해 동부 먼바다 등 3곳 풍랑주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205046200527",
+       "audio": "audio/society-female-202612051057-010.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "형광펜, 색연필, 지우개 모두 금지…내달 변호사 시험 부정행위 막기 안간힘",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290649.html",
+       "audio": "audio/society-female-202612051057-011.mp3",
+       "duration": 7.2
+      },
+      {
+       "title": "11번가서 외부 시스템 침입으로 7천485명 개인정보 유출",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205045000030",
+       "audio": "audio/society-female-202612051057-012.mp3",
+       "duration": 13.5
+      },
+      {
+       "title": "전북 돌풍·번개 동반한 비…6일까지 많은 곳 100㎜ 이상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205044500055",
+       "audio": "audio/society-female-202612051057-013.mp3",
+       "duration": 11.5
+      },
+      {
+       "title": "영동·중앙고속도로 잇단 빗길 사고…차량 전도·추돌",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205044300062",
+       "audio": "audio/society-female-202612051057-014.mp3",
+       "duration": 10.7
+      },
+      {
+       "title": "AI 곡 첫 음방 1위, 그럼 연말 시상식 트로피는 누가…인공지능? 기획자?",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290638.html",
+       "audio": "audio/society-female-202612051057-015.mp3",
+       "duration": 7.8
+      },
+      {
+       "title": "부산 아파트서 불…50대 남성 1명 중상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205042200051",
+       "audio": "audio/society-female-202612051057-016.mp3",
+       "duration": 11.3
+      },
+      {
+       "title": "“혈행개선!” 약인 척하는 ‘알부민’…“달걀흰자서 추출한 일반식품일 뿐”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/health/1290631.html",
+       "audio": "audio/society-female-202612051057-017.mp3",
+       "duration": 5.8
+      },
+      {
+       "title": "서해안고속도로서 빗길 감속 차량 3대 추돌…2명 다쳐",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205041700063",
+       "audio": "audio/society-female-202612051057-018.mp3",
+       "duration": 14.4
+      },
+      {
+       "title": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205039600004",
+       "audio": "audio/society-female-202612051057-019.mp3",
+       "duration": 13.7
+      },
+      {
+       "title": "[충북소식] 구세군 자선냄비 시종식…24일까지 2억원 모금",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205040500064",
+       "audio": "audio/society-female-202612051057-020.mp3",
+       "duration": 14.2
+      },
+      {
+       "title": "충남 태안 호우주의보 해제",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205040300527",
+       "audio": "audio/society-female-202612051057-021.mp3",
+       "duration": 9.4
+      },
+      {
+       "title": "민주화 후 정치개혁 추적…'타협의 정치' 모색한 장훈 교수 별세",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033900505",
+       "audio": "audio/society-female-202612051057-022.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "“어디서 나대냐”…연고전서 ‘학생 폭행 혐의’ 전 연세체육회 임원, 맞고소까지",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290614.html",
+       "audio": "audio/society-female-202612051057-023.mp3",
+       "duration": 6.6
+      },
+      {
+       "title": "전남광주서 고속도로 사고 잇따라…1명 경상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205038800054",
+       "audio": "audio/society-female-202612051057-024.mp3",
+       "duration": 13.6
+      },
+      {
+       "title": "윤석열 ‘평양 무인기’ 항소심 징역 23년…“북한 도발 유도하려 한 것”",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/society/society_general/1290610.html",
+       "audio": "audio/society-female-202612051057-025.mp3",
+       "duration": 5.6
+      },
+      {
+       "title": "증평 다가구주택서 가스 폭발 화재…2명 부상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205038400064",
+       "audio": "audio/society-female-202612051057-026.mp3",
+       "duration": 13.7
+      },
+      {
+       "title": "서울버스 통상임금 기준 209시간 근거는…\"기존 노사합의 따라야\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205035600004",
+       "audio": "audio/society-female-202612051057-027.mp3",
+       "duration": 14.2
+      },
+      {
+       "title": "남해 먼바다에 풍랑주의보…제주도산지 등 10곳 강풍주의보 유지",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205037500527",
+       "audio": "audio/society-female-202612051057-028.mp3",
+       "duration": 13.1
+      },
+      {
+       "title": "전남 남해안에 풍랑주의보…전남 서해안 등 7곳 풍랑주의보 유지",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205037400527",
+       "audio": "audio/society-female-202612051057-029.mp3",
+       "duration": 14.7
+      },
+      {
+       "title": "전주 구세군 자선냄비 시종식…31일까지 거점 3곳서 모금",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034800055",
+       "audio": "audio/society-female-202612051057-030.mp3",
+       "duration": 13.5
+      },
+      {
+       "title": "경남교육청, 신규·저연차 교사 토론회…교직 정착·교권 보호",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204140900052",
+       "audio": "audio/society-female-202612051057-031.mp3",
+       "duration": 14.4
+      },
+      {
+       "title": "20·30대 10명 중 6명 \"육아휴직·근로시간 단축 쓰기 어렵다\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025400530",
+       "audio": "audio/society-female-202612051057-032.mp3",
+       "duration": 13.7
+      },
+      {
+       "title": "여의도순복음교회, 한부모 20가정에 1천만원 지원",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034200005",
+       "audio": "audio/society-female-202612051057-033.mp3",
+       "duration": 14.2
+      },
+      {
+       "title": "광명 식당서 SUV가 외부 대기실로 돌진…4명 경상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034000061",
+       "audio": "audio/society-female-202612051057-034.mp3",
+       "duration": 14.3
+      },
+      {
+       "title": "[부고] 구국모(서울사이버대 수석부총장)씨 모친상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033400505",
+       "audio": "audio/society-female-202612051057-035.mp3",
+       "duration": 19.8
+      },
+      {
+       "title": "서귀포시남부·제주시북부 강풍주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033100527",
+       "audio": "audio/society-female-202612051057-036.mp3",
+       "duration": 11.5
+      },
+      {
+       "title": "승용차 신호등 기둥 충돌 후 화재…\"음주 운전\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205032900063",
+       "audio": "audio/society-female-202612051057-037.mp3",
+       "duration": 13.2
+      },
+      {
+       "title": "[샷!] \"익숙한데 또 낯선 한국\"…'K-일상'의 재발견",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261203127400505",
+       "audio": "audio/society-female-202612051057-038.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "익산 주택가 주차 전기차 화재…10시간여 만에 완진",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205032200055",
+       "audio": "audio/society-female-202612051057-039.mp3",
+       "duration": 13.1
+      },
+      {
+       "title": "충남 태안에 호우주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205031900527",
+       "audio": "audio/society-female-202612051057-040.mp3",
+       "duration": 9.5
+      },
+      {
+       "title": "거제 캠핑장서 SUV가 앉아있던 아이들 치어 3명 사상(종합2보)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028552057",
+       "audio": "audio/society-female-202612051057-041.mp3",
+       "duration": 15.2
+      },
+      {
+       "title": "[부고] 권은남(민주당 대전시당 공보국장)씨 부친상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030600063",
+       "audio": "audio/society-female-202612051057-042.mp3",
+       "duration": 19.4
+      },
+      {
+       "title": "서귀포시 동부 등 제주 5곳 강풍주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030800527",
+       "audio": "audio/society-female-202612051057-043.mp3",
+       "duration": 14.4
+      },
+      {
+       "title": "남해 먼바다에 풍랑주의보",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030700527",
+       "audio": "audio/society-female-202612051057-044.mp3",
+       "duration": 10.2
+      },
+      {
+       "title": "게이츠재단 서울사무소 개소…\"韓 역량으로 저소득국가에 도움\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205000600530",
+       "audio": "audio/society-female-202612051057-045.mp3",
+       "duration": 13.8
+      },
+      {
+       "title": "다음주 중반까지 강약 반복하며 비…강원영동은 다음 주말까지",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205029900530",
+       "audio": "audio/society-female-202612051057-046.mp3",
+       "duration": 15.2
+      },
+      {
+       "title": "거제 캠핑장서 SUV가 어린이들 치어 1명 사망·2명 부상(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028551057",
+       "audio": "audio/society-female-202612051057-047.mp3",
+       "duration": 15.1
+      },
+      {
+       "title": "부산 도시철도 객실에 라이터로 방화 시도…20대 남성 검거",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205029200051",
+       "audio": "audio/society-female-202612051057-048.mp3",
+       "duration": 14.8
+      },
+      {
+       "title": "노동장관, '첫 단체협약' 리노공업 방문 \"일터 민주주의 출발점\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028900530",
+       "audio": "audio/society-female-202612051057-049.mp3",
+       "duration": 12.9
+      },
+      {
+       "title": "국힘 \"與, 曺탄핵 기각시 전원 의원직 사퇴·당해산 약속해야\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027500001",
+       "audio": "audio/society-female-202612051057-050.mp3",
+       "duration": 14.3
+      },
+      {
+       "title": "경남 산청군 주택서 화재…60대 거주자 사망",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205029100057",
+       "audio": "audio/society-female-202612051057-051.mp3",
+       "duration": 13.6
+      },
+      {
+       "title": "낚싯배서 보온병에 술 숨겨 마신 60대 적발",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028600055",
+       "audio": "audio/society-female-202612051057-052.mp3",
+       "duration": 13.2
+      },
+      {
+       "title": "거제 캠핑장서 SUV가 어린이들 치어 1명 심정지·2명 부상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028500057",
+       "audio": "audio/society-female-202612051057-053.mp3",
+       "duration": 14.9
+      },
+      {
+       "title": "청주교도소 이전 물꼬 트나…보은 이전안 '급부상'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205026600064",
+       "audio": "audio/society-female-202612051057-054.mp3",
+       "duration": 11.9
+      },
+      {
+       "title": "'장기·경력'서 '일 경험·포용'으로…변화하는 코이카 해외봉사",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025700371",
+       "audio": "audio/society-female-202612051057-055.mp3",
+       "duration": 14.2
+      },
+      {
+       "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205026100011",
+       "audio": "audio/society-female-202612051057-056.mp3",
+       "duration": 8.9
+      },
+      {
+       "title": "\"머리카락에 카메라 숨겨\"…고교내신 AI부정 인증글에 경찰 조사",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027000063",
+       "audio": "audio/society-female-202612051057-057.mp3",
+       "duration": 13.6
+      },
+      {
+       "title": "금요일밤 음주운전 646건 적발…연말연시 단속 이어간다",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025500004",
+       "audio": "audio/society-female-202612051057-058.mp3",
+       "duration": 12.6
+      }
+     ]
+    }
+   }
+  },
+  "world": {
+   "label": "국제",
+   "updated_at": "2026-12-05T11:09:19.321839+00:00",
+   "voices": {
+    "male": {
+     "total_sec": 851.7,
+     "chunks": [
+      {
+       "title": "국제 뉴스 브리핑",
+       "source": "",
+       "link": "",
+       "audio": "audio/world-male-202612051057-000.mp3",
+       "duration": 6.6
+      },
+      {
+       "title": "\"오만만 UAE 앞바다서 유조선 잇단 피격\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205050100099",
+       "audio": "audio/world-male-202612051057-001.mp3",
+       "duration": 13.3
+      },
+      {
+       "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204169900051",
+       "audio": "audio/world-male-202612051057-002.mp3",
+       "duration": 15.9
+      },
+      {
+       "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여명 붙잡고 인질극(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205041251084",
+       "audio": "audio/world-male-202612051057-003.mp3",
+       "duration": 17.9
+      },
+      {
+       "title": "“미국에 공장 지어라” 트럼프, 300% 관세 또 경고…한국 콕 짚기도",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290660.html",
+       "audio": "audio/world-male-202612051057-004.mp3",
+       "duration": 7.5
+      },
+      {
+       "title": "\"이란, 미국과 협상 교착에 영국에 중재 요청\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205047400085",
+       "audio": "audio/world-male-202612051057-005.mp3",
+       "duration": 13.7
+      },
+      {
+       "title": "네팔 정부, 대홍수 희생자 DNA 대조로 첫 신원 확인…시신 인도 착수",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/asiapacific/1290659.html",
+       "audio": "audio/world-male-202612051057-006.mp3",
+       "duration": 7.4
+      },
+      {
+       "title": "호르무즈서 美 전투기 추락…\"격추\"·\"오인사격\" 엇갈려(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027251009",
+       "audio": "audio/world-male-202612051057-007.mp3",
+       "duration": 16.2
+      },
+      {
+       "title": "中 고위급 부패조사 속도…전현직 '지방 1인자' 줄줄이 낙마(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205032551089",
+       "audio": "audio/world-male-202612051057-008.mp3",
+       "duration": 16.1
+      },
+      {
+       "title": "트럼프, ‘북-중 회담’ 질문 끊으며 “우린 만날 것”…회동 상대는 안 밝혀",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290646.html",
+       "audio": "audio/world-male-202612051057-009.mp3",
+       "duration": 7.4
+      },
+      {
+       "title": "공항서 지워진 존 웨인 이름, 트럼프가 국유림에 붙여",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205042300009",
+       "audio": "audio/world-male-202612051057-010.mp3",
+       "duration": 13.7
+      },
+      {
+       "title": "‘1-877-446-6723’ 산타 위치 전화번호… 북미항공사령부의 71년째 ‘추적’",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290645.html",
+       "audio": "audio/world-male-202612051057-011.mp3",
+       "duration": 11.0
+      },
+      {
+       "title": "美 뉴욕 지하철서 10대들에 폭행당한 중국계 40대 남성 숨져",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205041500009",
+       "audio": "audio/world-male-202612051057-012.mp3",
+       "duration": 15.7
+      },
+      {
+       "title": "파키스탄 무장단체, 남서부 광산 습격…30여명 붙잡고 인질극",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205041200084",
+       "audio": "audio/world-male-202612051057-013.mp3",
+       "duration": 16.9
+      },
+      {
+       "title": "\"日 반중정서 확대 배경엔 '아시아 최고' 우월감 상실\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205039300073",
+       "audio": "audio/world-male-202612051057-014.mp3",
+       "duration": 14.4
+      },
+      {
+       "title": "미국 내 공장도 막는다…미 하원, ‘2042년까지 중국차 금지법’ 내주 표결",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/international_general/1290609.html",
+       "audio": "audio/world-male-202612051057-015.mp3",
+       "duration": 8.6
+      },
+      {
+       "title": "中고속도로 터널서 트럭 화재…26명 사망",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205039400089",
+       "audio": "audio/world-male-202612051057-016.mp3",
+       "duration": 12.1
+      },
+      {
+       "title": "프랑스 ‘인간 동물원’ 전시되다 숨진 원주민 6명, 134년 만에 고향으로",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/international_general/1290587.html",
+       "audio": "audio/world-male-202612051057-017.mp3",
+       "duration": 7.5
+      },
+      {
+       "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034351009",
+       "audio": "audio/world-male-202612051057-018.mp3",
+       "duration": 15.9
+      },
+      {
+       "title": "트럼프 \"김정은과 아주 좋은 관계…조만간 만날 것\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205035300009",
+       "audio": "audio/world-male-202612051057-019.mp3",
+       "duration": 13.2
+      },
+      {
+       "title": "\"내가 먼저 접근\"…젠슨황, 청문회서 앨리스황과 관계 전말 증언",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034900091",
+       "audio": "audio/world-male-202612051057-020.mp3",
+       "duration": 17.4
+      },
+      {
+       "title": "'경영난' 日혼다, 새 사장에 40대 기술전문가 선임 유력",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034500073",
+       "audio": "audio/world-male-202612051057-021.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "비트코인 흔든 오픈AI·앤트로픽 ‘비공개 발견’…NSA, ‘암호학 연구 중단’ 요청",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290555.html",
+       "audio": "audio/world-male-202612051057-022.mp3",
+       "duration": 7.7
+      },
+      {
+       "title": "홍콩매체, 한준호 '싱가포르인 비하 논란' 발언 보도",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033700089",
+       "audio": "audio/world-male-202612051057-023.mp3",
+       "duration": 13.9
+      },
+      {
+       "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034300009",
+       "audio": "audio/world-male-202612051057-024.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "네팔, 'DNA로 신원 파악' 대홍수 희생자 시신 유족에 인도",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033200084",
+       "audio": "audio/world-male-202612051057-025.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "젠슨황, 美하원 청문회서 \"모른다\" 260회…\"메시지 주기적 삭제\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205026251091",
+       "audio": "audio/world-male-202612051057-026.mp3",
+       "duration": 17.7
+      },
+      {
+       "title": "中 고위급 부패조사 속도…한달새 전현직 '지방 1인자' 3명 낙마",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205032500089",
+       "audio": "audio/world-male-202612051057-027.mp3",
+       "duration": 15.3
+      },
+      {
+       "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205003552075",
+       "audio": "audio/world-male-202612051057-028.mp3",
+       "duration": 16.9
+      },
+      {
+       "title": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290494.html",
+       "audio": "audio/world-male-202612051057-029.mp3",
+       "duration": 7.5
+      },
+      {
+       "title": "트럼프, '재즈 전설' 빌리 홀리데이 80년만에 사후 사면",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205031200009",
+       "audio": "audio/world-male-202612051057-030.mp3",
+       "duration": 15.3
+      },
+      {
+       "title": "평화상 시상 일주일 앞 노벨위원장 ‘경질’…트럼프 “노르웨이 망신” 쾌재",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/international_general/1290492.html",
+       "audio": "audio/world-male-202612051057-031.mp3",
+       "duration": 6.7
+      },
+      {
+       "title": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030000071",
+       "audio": "audio/world-male-202612051057-032.mp3",
+       "duration": 16.8
+      },
+      {
+       "title": "도쿄도지사, 중국인 전철역살인에 中겨냥 독설…차별발언 논란도",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205029800073",
+       "audio": "audio/world-male-202612051057-033.mp3",
+       "duration": 15.6
+      },
+      {
+       "title": "“2028년 민주 상원 60석 가능…경제 못 풀면 2030년 공화 반격” [인터뷰]",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290478.html",
+       "audio": "audio/world-male-202612051057-034.mp3",
+       "duration": 8.4
+      },
+      {
+       "title": "美텍사스서 또 ICE 총격…한낮 쇼핑센터 발포로 남성 1명 중상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205029600075",
+       "audio": "audio/world-male-202612051057-035.mp3",
+       "duration": 15.7
+      },
+      {
+       "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028700009",
+       "audio": "audio/world-male-202612051057-036.mp3",
+       "duration": 17.1
+      },
+      {
+       "title": "네팔, 대홍수 실종 3915명 사망자 공식 인정...수력발전소 현장 한국인 9명도",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/international_general/1290444.html",
+       "audio": "audio/world-male-202612051057-037.mp3",
+       "duration": 8.5
+      },
+      {
+       "title": "테슬라, 中서 주행보조 업그레이드…\"여전히 운전자 감독 필요\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028100089",
+       "audio": "audio/world-male-202612051057-038.mp3",
+       "duration": 15.1
+      },
+      {
+       "title": "'장기·경력'서 '일 경험·포용'으로…변화하는 코이카 해외봉사",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025700371",
+       "audio": "audio/world-male-202612051057-039.mp3",
+       "duration": 15.6
+      },
+      {
+       "title": "‘2천만 미국인의 총’ 대 ‘총기 난사 대명사’…AR-15 규제 운명은",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290407.html",
+       "audio": "audio/world-male-202612051057-040.mp3",
+       "duration": 6.3
+      },
+      {
+       "title": "美 F-16 추락한 호르무즈 해협선 미·이란 '조용한 전투'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027200009",
+       "audio": "audio/world-male-202612051057-041.mp3",
+       "duration": 15.8
+      },
+      {
+       "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027400009",
+       "audio": "audio/world-male-202612051057-042.mp3",
+       "duration": 15.7
+      },
+      {
+       "title": "日자민당, 정치자금 '싹쓸이'…다카이치, 2년 연속 모금 1위",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027300073",
+       "audio": "audio/world-male-202612051057-043.mp3",
+       "duration": 16.6
+      },
+      {
+       "title": "젠슨황, 美하원 청문회서 \"모른다·기억 안난다\" 답변만 260회",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205026200091",
+       "audio": "audio/world-male-202612051057-044.mp3",
+       "duration": 16.4
+      },
+      {
+       "title": "\"밴스, 카타르·UAE 당국자 만나 '이란과 소통' 조율\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025300009",
+       "audio": "audio/world-male-202612051057-045.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "\"네덜란드, ASML 중국수출 규제 완화안도 거부…폐기 입장\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205022700009",
+       "audio": "audio/world-male-202612051057-046.mp3",
+       "duration": 15.2
+      },
+      {
+       "title": "\"유튜브, 광고 거래를 외부 플랫폼에 개방 검토\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205021600009",
+       "audio": "audio/world-male-202612051057-047.mp3",
+       "duration": 13.2
+      },
+      {
+       "title": "\"스카이댄스, CNN 직원 희망퇴직 실시\"…정리해고 뒤이을 듯",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205022300009",
+       "audio": "audio/world-male-202612051057-048.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "청문회서 무너진 젠슨 황 'AI 황제' 이미지…무한조사 늪으로",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205020400091",
+       "audio": "audio/world-male-202612051057-049.mp3",
+       "duration": 16.3
+      },
+      {
+       "title": "북미서 코로나19 변이 바이러스 페리조브 확산…\"전염력 높아\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205021700075",
+       "audio": "audio/world-male-202612051057-050.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "美언론 \"F-16, 이란에 격추 가능성\"…트럼프는 \"격추여부 몰라\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205021100071",
+       "audio": "audio/world-male-202612051057-051.mp3",
+       "duration": 17.1
+      },
+      {
+       "title": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205005651091",
+       "audio": "audio/world-male-202612051057-052.mp3",
+       "duration": 16.7
+      },
+      {
+       "title": "앤트로픽·오픈AI, 中해커에 취약…\"모델가중치 탈취 방어 미흡\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205019800009",
+       "audio": "audio/world-male-202612051057-053.mp3",
+       "duration": 16.7
+      },
+      {
+       "title": "미 F-16, 호르무즈 인근서 추락…무인수상정이 조종사 구조",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205018700009",
+       "audio": "audio/world-male-202612051057-054.mp3",
+       "duration": 12.5
+      },
+      {
+       "title": "오픈AI, 이용자수 대신 단기 매출 우선…상장 대비",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205017900009",
+       "audio": "audio/world-male-202612051057-055.mp3",
+       "duration": 14.7
+      },
+      {
+       "title": "'200조원 부자' 버핏의 마지막길…조촐한 가족장으로 영면(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205005851072",
+       "audio": "audio/world-male-202612051057-056.mp3",
+       "duration": 15.0
+      },
+      {
+       "title": "\"中 연계 해커들, AI 활용해 美 CIA·FBI 등 잇따라 해킹\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205008151072",
+       "audio": "audio/world-male-202612051057-057.mp3",
+       "duration": 20.1
+      },
+      {
+       "title": "[아프리카인물열전](49)'그라운드의 흑표범' 조지 웨아…발롱도르에서 대통령까지",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261007208400079",
+       "audio": "audio/world-male-202612051057-058.mp3",
+       "duration": 19.2
+      },
+      {
+       "title": "마운자로 제조사, '한국인 원정구매'에 \"日당뇨환자 공급부담 우려\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205013700009",
+       "audio": "audio/world-male-202612051057-059.mp3",
+       "duration": 15.2
+      },
+      {
+       "title": "피지 수바 남남동쪽 바다서 규모 6.4 지진 발생",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205014700530",
+       "audio": "audio/world-male-202612051057-060.mp3",
+       "duration": 18.0
+      }
+     ]
+    },
+    "female": {
+     "total_sec": 760.9,
+     "chunks": [
+      {
+       "title": "국제 뉴스 브리핑",
+       "source": "",
+       "link": "",
+       "audio": "audio/world-female-202612051057-000.mp3",
+       "duration": 6.0
+      },
+      {
+       "title": "\"오만만 UAE 앞바다서 유조선 잇단 피격\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205050100099",
+       "audio": "audio/world-female-202612051057-001.mp3",
+       "duration": 11.5
+      },
+      {
+       "title": "국내 연안 참다랑어 어획량 늘린다…대형어 쿼터 75.8% 확대",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261204169900051",
+       "audio": "audio/world-female-202612051057-002.mp3",
+       "duration": 14.7
+      },
+      {
+       "title": "파키스탄 무장단체, 광산 공격 5명 사망…20여명 붙잡고 인질극(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205041251084",
+       "audio": "audio/world-female-202612051057-003.mp3",
+       "duration": 15.4
+      },
+      {
+       "title": "“미국에 공장 지어라” 트럼프, 300% 관세 또 경고…한국 콕 짚기도",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290660.html",
+       "audio": "audio/world-female-202612051057-004.mp3",
+       "duration": 6.5
+      },
+      {
+       "title": "\"이란, 미국과 협상 교착에 영국에 중재 요청\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205047400085",
+       "audio": "audio/world-female-202612051057-005.mp3",
+       "duration": 12.4
+      },
+      {
+       "title": "네팔 정부, 대홍수 희생자 DNA 대조로 첫 신원 확인…시신 인도 착수",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/asiapacific/1290659.html",
+       "audio": "audio/world-female-202612051057-006.mp3",
+       "duration": 6.8
+      },
+      {
+       "title": "호르무즈서 美 전투기 추락…\"격추\"·\"오인사격\" 엇갈려(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027251009",
+       "audio": "audio/world-female-202612051057-007.mp3",
+       "duration": 13.6
+      },
+      {
+       "title": "中 고위급 부패조사 속도…전현직 '지방 1인자' 줄줄이 낙마(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205032551089",
+       "audio": "audio/world-female-202612051057-008.mp3",
+       "duration": 14.3
+      },
+      {
+       "title": "트럼프, ‘북-중 회담’ 질문 끊으며 “우린 만날 것”…회동 상대는 안 밝혀",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290646.html",
+       "audio": "audio/world-female-202612051057-009.mp3",
+       "duration": 6.1
+      },
+      {
+       "title": "공항서 지워진 존 웨인 이름, 트럼프가 국유림에 붙여",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205042300009",
+       "audio": "audio/world-female-202612051057-010.mp3",
+       "duration": 13.1
+      },
+      {
+       "title": "‘1-877-446-6723’ 산타 위치 전화번호… 북미항공사령부의 71년째 ‘추적’",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290645.html",
+       "audio": "audio/world-female-202612051057-011.mp3",
+       "duration": 9.4
+      },
+      {
+       "title": "美 뉴욕 지하철서 10대들에 폭행당한 중국계 40대 남성 숨져",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205041500009",
+       "audio": "audio/world-female-202612051057-012.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "파키스탄 무장단체, 남서부 광산 습격…30여명 붙잡고 인질극",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205041200084",
+       "audio": "audio/world-female-202612051057-013.mp3",
+       "duration": 15.3
+      },
+      {
+       "title": "\"日 반중정서 확대 배경엔 '아시아 최고' 우월감 상실\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205039300073",
+       "audio": "audio/world-female-202612051057-014.mp3",
+       "duration": 12.8
+      },
+      {
+       "title": "미국 내 공장도 막는다…미 하원, ‘2042년까지 중국차 금지법’ 내주 표결",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/international_general/1290609.html",
+       "audio": "audio/world-female-202612051057-015.mp3",
+       "duration": 7.3
+      },
+      {
+       "title": "中고속도로 터널서 트럭 화재…26명 사망",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205039400089",
+       "audio": "audio/world-female-202612051057-016.mp3",
+       "duration": 11.3
+      },
+      {
+       "title": "프랑스 ‘인간 동물원’ 전시되다 숨진 원주민 6명, 134년 만에 고향으로",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/international_general/1290587.html",
+       "audio": "audio/world-female-202612051057-017.mp3",
+       "duration": 6.5
+      },
+      {
+       "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034351009",
+       "audio": "audio/world-female-202612051057-018.mp3",
+       "duration": 14.1
+      },
+      {
+       "title": "트럼프 \"김정은과 아주 좋은 관계…조만간 만날 것\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205035300009",
+       "audio": "audio/world-female-202612051057-019.mp3",
+       "duration": 12.1
+      },
+      {
+       "title": "\"내가 먼저 접근\"…젠슨황, 청문회서 앨리스황과 관계 전말 증언",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034900091",
+       "audio": "audio/world-female-202612051057-020.mp3",
+       "duration": 14.8
+      },
+      {
+       "title": "'경영난' 日혼다, 새 사장에 40대 기술전문가 선임 유력",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034500073",
+       "audio": "audio/world-female-202612051057-021.mp3",
+       "duration": 13.3
+      },
+      {
+       "title": "비트코인 흔든 오픈AI·앤트로픽 ‘비공개 발견’…NSA, ‘암호학 연구 중단’ 요청",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290555.html",
+       "audio": "audio/world-female-202612051057-022.mp3",
+       "duration": 7.0
+      },
+      {
+       "title": "홍콩매체, 한준호 '싱가포르인 비하 논란' 발언 보도",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033700089",
+       "audio": "audio/world-female-202612051057-023.mp3",
+       "duration": 13.3
+      },
+      {
+       "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205034300009",
+       "audio": "audio/world-female-202612051057-024.mp3",
+       "duration": 13.8
+      },
+      {
+       "title": "네팔, 'DNA로 신원 파악' 대홍수 희생자 시신 유족에 인도",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205033200084",
+       "audio": "audio/world-female-202612051057-025.mp3",
+       "duration": 13.7
+      },
+      {
+       "title": "젠슨황, 美하원 청문회서 \"모른다\" 260회…\"메시지 주기적 삭제\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205026251091",
+       "audio": "audio/world-female-202612051057-026.mp3",
+       "duration": 14.5
+      },
+      {
+       "title": "中 고위급 부패조사 속도…한달새 전현직 '지방 1인자' 3명 낙마",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205032500089",
+       "audio": "audio/world-female-202612051057-027.mp3",
+       "duration": 14.2
+      },
+      {
+       "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205003552075",
+       "audio": "audio/world-female-202612051057-028.mp3",
+       "duration": 14.2
+      },
+      {
+       "title": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290494.html",
+       "audio": "audio/world-female-202612051057-029.mp3",
+       "duration": 6.7
+      },
+      {
+       "title": "트럼프, '재즈 전설' 빌리 홀리데이 80년만에 사후 사면",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205031200009",
+       "audio": "audio/world-female-202612051057-030.mp3",
+       "duration": 14.2
+      },
+      {
+       "title": "평화상 시상 일주일 앞 노벨위원장 ‘경질’…트럼프 “노르웨이 망신” 쾌재",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/international_general/1290492.html",
+       "audio": "audio/world-female-202612051057-031.mp3",
+       "duration": 5.8
+      },
+      {
+       "title": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205030000071",
+       "audio": "audio/world-female-202612051057-032.mp3",
+       "duration": 14.7
+      },
+      {
+       "title": "도쿄도지사, 중국인 전철역살인에 中겨냥 독설…차별발언 논란도",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205029800073",
+       "audio": "audio/world-female-202612051057-033.mp3",
+       "duration": 14.8
+      },
+      {
+       "title": "“2028년 민주 상원 60석 가능…경제 못 풀면 2030년 공화 반격” [인터뷰]",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290478.html",
+       "audio": "audio/world-female-202612051057-034.mp3",
+       "duration": 7.0
+      },
+      {
+       "title": "美텍사스서 또 ICE 총격…한낮 쇼핑센터 발포로 남성 1명 중상",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205029600075",
+       "audio": "audio/world-female-202612051057-035.mp3",
+       "duration": 14.0
+      },
+      {
+       "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028700009",
+       "audio": "audio/world-female-202612051057-036.mp3",
+       "duration": 15.1
+      },
+      {
+       "title": "네팔, 대홍수 실종 3915명 사망자 공식 인정...수력발전소 현장 한국인 9명도",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/international_general/1290444.html",
+       "audio": "audio/world-female-202612051057-037.mp3",
+       "duration": 8.3
+      },
+      {
+       "title": "테슬라, 中서 주행보조 업그레이드…\"여전히 운전자 감독 필요\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205028100089",
+       "audio": "audio/world-female-202612051057-038.mp3",
+       "duration": 13.4
+      },
+      {
+       "title": "'장기·경력'서 '일 경험·포용'으로…변화하는 코이카 해외봉사",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025700371",
+       "audio": "audio/world-female-202612051057-039.mp3",
+       "duration": 14.2
+      },
+      {
+       "title": "‘2천만 미국인의 총’ 대 ‘총기 난사 대명사’…AR-15 규제 운명은",
+       "source": "한겨레",
+       "link": "https://www.hani.co.kr/arti/international/america/1290407.html",
+       "audio": "audio/world-female-202612051057-040.mp3",
+       "duration": 5.6
+      },
+      {
+       "title": "美 F-16 추락한 호르무즈 해협선 미·이란 '조용한 전투'",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027200009",
+       "audio": "audio/world-female-202612051057-041.mp3",
+       "duration": 13.5
+      },
+      {
+       "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027400009",
+       "audio": "audio/world-female-202612051057-042.mp3",
+       "duration": 14.0
+      },
+      {
+       "title": "日자민당, 정치자금 '싹쓸이'…다카이치, 2년 연속 모금 1위",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205027300073",
+       "audio": "audio/world-female-202612051057-043.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "젠슨황, 美하원 청문회서 \"모른다·기억 안난다\" 답변만 260회",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205026200091",
+       "audio": "audio/world-female-202612051057-044.mp3",
+       "duration": 13.9
+      },
+      {
+       "title": "\"밴스, 카타르·UAE 당국자 만나 '이란과 소통' 조율\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205025300009",
+       "audio": "audio/world-female-202612051057-045.mp3",
+       "duration": 13.6
+      },
+      {
+       "title": "\"네덜란드, ASML 중국수출 규제 완화안도 거부…폐기 입장\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205022700009",
+       "audio": "audio/world-female-202612051057-046.mp3",
+       "duration": 13.0
+      },
+      {
+       "title": "\"유튜브, 광고 거래를 외부 플랫폼에 개방 검토\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205021600009",
+       "audio": "audio/world-female-202612051057-047.mp3",
+       "duration": 12.5
+      },
+      {
+       "title": "\"스카이댄스, CNN 직원 희망퇴직 실시\"…정리해고 뒤이을 듯",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205022300009",
+       "audio": "audio/world-female-202612051057-048.mp3",
+       "duration": 14.6
+      },
+      {
+       "title": "청문회서 무너진 젠슨 황 'AI 황제' 이미지…무한조사 늪으로",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205020400091",
+       "audio": "audio/world-female-202612051057-049.mp3",
+       "duration": 14.4
+      },
+      {
+       "title": "북미서 코로나19 변이 바이러스 페리조브 확산…\"전염력 높아\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205021700075",
+       "audio": "audio/world-female-202612051057-050.mp3",
+       "duration": 13.3
+      },
+      {
+       "title": "美언론 \"F-16, 이란에 격추 가능성\"…트럼프는 \"격추여부 몰라\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205021100071",
+       "audio": "audio/world-female-202612051057-051.mp3",
+       "duration": 14.3
+      },
+      {
+       "title": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205005651091",
+       "audio": "audio/world-female-202612051057-052.mp3",
+       "duration": 14.4
+      },
+      {
+       "title": "앤트로픽·오픈AI, 中해커에 취약…\"모델가중치 탈취 방어 미흡\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205019800009",
+       "audio": "audio/world-female-202612051057-053.mp3",
+       "duration": 15.2
+      },
+      {
+       "title": "미 F-16, 호르무즈 인근서 추락…무인수상정이 조종사 구조",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205018700009",
+       "audio": "audio/world-female-202612051057-054.mp3",
+       "duration": 11.1
+      },
+      {
+       "title": "오픈AI, 이용자수 대신 단기 매출 우선…상장 대비",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205017900009",
+       "audio": "audio/world-female-202612051057-055.mp3",
+       "duration": 13.7
+      },
+      {
+       "title": "'200조원 부자' 버핏의 마지막길…조촐한 가족장으로 영면(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205005851072",
+       "audio": "audio/world-female-202612051057-056.mp3",
+       "duration": 13.5
+      },
+      {
+       "title": "\"中 연계 해커들, AI 활용해 美 CIA·FBI 등 잇따라 해킹\"(종합)",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205008151072",
+       "audio": "audio/world-female-202612051057-057.mp3",
+       "duration": 16.8
+      },
+      {
+       "title": "[아프리카인물열전](49)'그라운드의 흑표범' 조지 웨아…발롱도르에서 대통령까지",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261007208400079",
+       "audio": "audio/world-female-202612051057-058.mp3",
+       "duration": 17.3
+      },
+      {
+       "title": "마운자로 제조사, '한국인 원정구매'에 \"日당뇨환자 공급부담 우려\"",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205013700009",
+       "audio": "audio/world-female-202612051057-059.mp3",
+       "duration": 14.1
+      },
+      {
+       "title": "피지 수바 남남동쪽 바다서 규모 6.4 지진 발생",
+       "source": "연합뉴스",
+       "link": "https://www.yna.co.kr/view/AKR20261205014700530",
+       "audio": "audio/world-female-202612051057-060.mp3",
+       "duration": 16.7
+      }
+     ]
+    }
+   }
+  }
+ },
+ "updated_at": "2026-12-05T11:09:19.321931+00:00"
+}
